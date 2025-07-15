@@ -17,7 +17,7 @@ export default function ContactPage() {
       <div className="container mx-auto px-4 py-12">
         {/* Header */}
         <div className="text-center mb-16">
-        <SmoothReveal className="text-center">
+        <SmoothReveal ">
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Get in Touch</h1>
           <p className="text-xl text-orange-600 max-w-2xl mx-auto leading-relaxed">
             We'd love to hear from you. Whether you have questions about our classes, want to book a session, we're here for you.
@@ -102,7 +102,7 @@ export default function ContactPage() {
                 </div>
               </CardContent>
             </Card>
-          </SmoothReveal
+          </SmoothReveal>
           </div>
         </div>
 
