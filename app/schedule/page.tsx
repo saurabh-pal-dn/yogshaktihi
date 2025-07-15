@@ -116,8 +116,8 @@ export default function SchedulePage() {
 
       {/* Regular Classes */}
       <section>
-        <SmoothReveal className="text-center mb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <SmoothReveal className="text-center mb-16">
         <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
           <Users className="h-8 w-8 mr-3" />
           Weekly Class Schedule
@@ -149,6 +149,8 @@ export default function SchedulePage() {
             </SmoothReveal>
           ))}
         </div>
+        </div>
+
       </section>
 
       {/* Special Workshops This Month */}
