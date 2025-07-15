@@ -24,37 +24,37 @@ export default function AboutPage() {
 
       {/* Our Story */}
       <section className="mb-16">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
           <SmoothReveal className="text-center mb-16">
-            <div>
-              <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Our Story</h2>
-              <div className="space-y-4 text-orange-600">
-                <p>
-                  Yogshaktihi was born out of a deeply personal journey. As a fashion model living in a fast-paced, demanding world, I often found myself overwhelmed and disconnected. It was through the practice of yoga that I discovered a sense of grounding - physically, emotionally, and spiritually. Yoga gave me strength, peace, and clarity. It helped me navigate the chaos, stay centered, and live with more intention. I created Yogshaktihi to share this transformative experience with others to build a community where we move beyond appearances and truly connect with ourselves.
-                </p>
-                <p>
-                  Here at Yogshaktihi, we focus not just on flexibility or fitness, but on mindful movement, breath, and inner awareness. There's no pressure to perform - just space to be real, present, and supported.
-                </p>
-                <p>
-                  Whether you're brand new to yoga or deepening your practice, you're welcome here. If you're seeking balance, calm, or a deeper connection to yourself, this is your place.
-                </p>
-                <p>
-                Let's journey inward together.
-                </p>
-                <p>
-                Thank you for being here. Namaste. 🙏
-                </p>
+            <div className="grid md:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Our Story</h2>
+                <div className="space-y-4 text-orange-600">
+                  <p>
+                    Yogshaktihi was born out of a deeply personal journey. As a fashion model living in a fast-paced, demanding world, I often found myself overwhelmed and disconnected. It was through the practice of yoga that I discovered a sense of grounding - physically, emotionally, and spiritually. Yoga gave me strength, peace, and clarity. It helped me navigate the chaos, stay centered, and live with more intention. I created Yogshaktihi to share this transformative experience with others to build a community where we move beyond appearances and truly connect with ourselves.
+                  </p>
+                  <p>
+                    Here at Yogshaktihi, we focus not just on flexibility or fitness, but on mindful movement, breath, and inner awareness. There's no pressure to perform - just space to be real, present, and supported.
+                  </p>
+                  <p>
+                    Whether you're brand new to yoga or deepening your practice, you're welcome here. If you're seeking balance, calm, or a deeper connection to yourself, this is your place.
+                  </p>
+                  <p>
+                  Let's journey inward together.
+                  </p>
+                  <p>
+                  Thank you for being here. Namaste. 🙏
+                  </p>
+                </div>
+              </div>
+              <div className="bg-white/80 rounded-lg p-8">
+                <img
+                  src="/placeholder.svg?height=400&width=500"
+                  alt="Yoga studio interior"
+                  className="w-full h-64 object-cover rounded-lg"
+                />
               </div>
             </div>
-            <div className="bg-white/80 rounded-lg p-8">
-              <img
-                src="/placeholder.svg?height=400&width=500"
-                alt="Yoga studio interior"
-                className="w-full h-64 object-cover rounded-lg"
-              />
-            </div>
           </SmoothReveal>
-          </div>
         </section>
 
 
