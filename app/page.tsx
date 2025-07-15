@@ -23,7 +23,7 @@ export default function HomePage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:orange-500 font-spartan px-8 py-3 bg-transparent"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-500 font-spartan px-8 py-3 bg-transparent"
               >
               <Link href="/schedule">Learn More</Link>
               </Button>
