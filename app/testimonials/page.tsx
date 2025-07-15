@@ -97,7 +97,7 @@ export default function TestimonialsPage() {
                 <Link href="/contact">Contact Us</Link>
               </Button>
             </div>
-            </SmoothReveal delay={300}>
+            </SmoothReveal>
 
           </section>
 
