@@ -105,7 +105,7 @@ export default function HomePage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-red-800 text-white py-12 px-4">
+      <footer className="bg-[#D5451B] text-white py-12 px-4">
         <div className="container mx-auto">
           <div className="flex justify-between space-x-10 mb-4">
             <div className="flex-1">

@@ -253,49 +253,25 @@ export default function SchedulePage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#D5451B] text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8">
-            <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <Leaf className="h-8 w-8 text-[#FF9B45]" />
-                <span className="font-jaini text-2xl">Serenity Yoga</span>
+      <footer className="bg-[#D5451B] text-white py-12 px-4">
+        <div className="container mx-auto">
+          <div className="flex justify-between space-x-10 mb-4">
+            <div className="flex-1">
+              <div>
+                <Leaf className="h-6 w-6" />
+                <span className="font-league font-extrabold text-xl">Yog</span>
+                <span className="font-jaini text-xl font-light">Shaktihi</span>
               </div>
-              <p className="font-spartan text-orange-100">
-                Where Energy Meets Purpose. Join us on a journey of mindfulness and transformation.
-              </p>
+              <p className="text-orange-100">Where Energy Meets Purpose</p>
             </div>
-
-            <div>
-              <h3 className="font-spartan text-lg font-semibold mb-4">Contact Info</h3>
-              <div className="space-y-2 font-spartan text-orange-100">
-                <div className="flex items-center">
-                  <MapPin className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  123 Wellness Street, Peaceful City, PC 12345
-                </div>
-                <div className="flex items-center">
-                  <Phone className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  (555) 123-YOGA
-                </div>
-                <div className="flex items-center">
-                  <Mail className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  hello@serenityyoga.com
-                </div>
+            <div className="flex-2">
+              <h3 className="text-lg font-medium mb-4">Contact Info</h3>
+              <div className="space-y-2 text-orange-100">
+                <p>＠yogshaktihi</p>
+                <p>📞 +91 76685 10005</p>
+                <p>✉️ info@yogshaktihi.in</p>
               </div>
             </div>
-
-            <div>
-              <h3 className="font-spartan text-lg font-semibold mb-4">Studio Hours</h3>
-              <div className="space-y-1 font-spartan text-orange-100">
-                <div>Monday - Friday: 6:00 AM - 9:00 PM</div>
-                <div>Saturday: 7:00 AM - 7:00 PM</div>
-                <div>Sunday: 8:00 AM - 6:00 PM</div>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-red-400 mt-8 pt-8 text-center font-spartan text-orange-100">
-            <p>&copy; 2024 Serenity Yoga. All rights reserved.</p>
           </div>
         </div>
       </footer>
