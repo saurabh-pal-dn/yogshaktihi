@@ -23,85 +23,80 @@ export default function AboutPage() {
       </div>
 
       {/* Our Story */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="mb-16">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-6">Our Story</h2>
-            <div className="space-y-6 font-spartan text-lg text-gray-700 text-left">
-              <p>
-                Founded in 2015, Serenity Yoga began as a small community studio with a big vision: to create a
-                sanctuary where people could find peace, strength, and connection in their daily lives.
-              </p>
-              <p>
-                Our founder, Maya Patel, discovered yoga during a challenging period in her corporate career. The
-                transformative power of the practice inspired her to leave the business world and dedicate her life to
-                sharing yoga's healing benefits with others.
-              </p>
-              <p>
-                Today, Serenity Yoga has grown into a thriving community of practitioners from all walks of life. We
-                believe that yoga is not just about physical postures—it's a holistic practice that nurtures the body,
-                calms the mind, and nourishes the spirit.
-              </p>
+            <div>
+              <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Our Story</h2>
+              <div className="space-y-4 text-orange-600">
+                <p>
+                  Yogshaktihi was born out of a deeply personal journey. As a fashion model living in a fast-paced, demanding world, I often found myself overwhelmed and disconnected. It was through the practice of yoga that I discovered a sense of grounding - physically, emotionally, and spiritually. Yoga gave me strength, peace, and clarity. It helped me navigate the chaos, stay centered, and live with more intention. I created Yogshaktihi to share this transformative experience with others to build a community where we move beyond appearances and truly connect with ourselves.
+                </p>
+                <p>
+                  Here at Yogshaktihi, we focus not just on flexibility or fitness, but on mindful movement, breath, and inner awareness. There's no pressure to perform - just space to be real, present, and supported.
+                </p>
+                <p>
+                  Whether you're brand new to yoga or deepening your practice, you're welcome here. If you're seeking balance, calm, or a deeper connection to yourself, this is your place.
+                </p>
+                <p>
+                Let's journey inward together.
+                </p>
+                <p>
+                Thank you for being here. Namaste. 🙏
+                </p>
+              </div>
+            </div>
+            <div className="bg-white/80 rounded-lg p-8">
+              <img
+                src="/placeholder.svg?height=400&width=500"
+                alt="Yoga studio interior"
+                className="w-full h-64 object-cover rounded-lg"
+              />
             </div>
           </SmoothReveal>
-        </div>
-      </section>
+          </div>
+        </section>
+
+
+
+      
 
       {/* Our Philosophy */}
-      <section className="py-20 bg-gradient-to-br from-orange-50 to-red-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <section className="mb-16 bg-white/50 rounded-lg p-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-6">Our Philosophy</h2>
-            <p className="font-spartan text-lg text-gray-600 max-w-2xl mx-auto">
-              We believe in the transformative power of yoga to heal, strengthen, and inspire
-            </p>
-          </SmoothReveal>
-
+          <h2 className="font-spartan text-3xl font-light text-red-800 mb-6 text-center">Our Philosophy</h2>
           <div className="grid md:grid-cols-3 gap-8">
-            <SmoothReveal delay={100}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-8 text-center">
-                  <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <Heart className="h-8 w-8 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Compassionate Practice</h3>
-                  <p className="font-spartan text-gray-600">
-                    We approach every practice with kindness, understanding that each person's journey is unique
-                  </p>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-8 text-center">
-                  <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <Users className="h-8 w-8 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Inclusive Community</h3>
-                  <p className="font-spartan text-gray-600">
-                    Our studio welcomes practitioners of all levels, backgrounds, and abilities
-                  </p>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-8 text-center">
-                  <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <Leaf className="h-8 w-8 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Holistic Wellness</h3>
-                  <p className="font-spartan text-gray-600">
-                    We focus on the complete well-being of body, mind, and spirit through integrated practices
-                  </p>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
+            <Card className="border-orange-100 bg-white/80">
+              <CardContent className="p-6">
+                <h3 className="text-xl font-medium text-red-800 mb-3">Mindful Movement</h3>
+                <p className="text-orange-600">
+                  Every pose is an opportunity to connect with your breath and be present in the moment.
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-orange-100 bg-white/80">
+              <CardContent className="p-6">
+                <h3 className="text-xl font-medium text-red-800 mb-3">Inclusive Community</h3>
+                <p className="text-orange-600">
+                  Yoga is for everyone, regardless of age, experience level, or physical ability.
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-orange-100 bg-white/80">
+              <CardContent className="p-6">
+                <h3 className="text-xl font-medium text-red-800 mb-3">Holistic Wellness</h3>
+                <p className="text-orange-600">
+                  We nurture the mind, body, and spirit through integrated wellness practices.
+                </p>
+              </CardContent>
+            </Card>
           </div>
-        </div>
-      </section>
+          </SmoothReveal>
+        </section>
+
+
+     
 
       {/* Meet Our Instructors */}
       <section className="py-20 bg-white">
