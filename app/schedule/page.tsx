@@ -98,7 +98,7 @@ export default function SchedulePage() {
   ]
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="bg-gradient-to-b from-orange-50 to-red-50 min-h-screen">
       <Navigation />
 
       {/* Hero Section */}
@@ -124,26 +124,28 @@ export default function SchedulePage() {
         </SmoothReveal>
         <div className="grid gap-6">
           {regularClasses.map((day, index) => (
-            <Card key={index} className="border-orange-100 bg-white/80">
-              <CardHeader>
-                <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="grid md:grid-cols-3 gap-4">
-                  {day.classes.map((classItem, classIndex) => (
-                    <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex justify-between items-start mb-2">
-                        <h4 className="font-medium text-red-800">{classItem.name}</h4>
+            <SmoothReveal delay={100}>
+              <Card key={index} className="border-orange-100 bg-white/80">
+                <CardHeader>
+                  <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <div className="grid md:grid-cols-3 gap-4">
+                    {day.classes.map((classItem, classIndex) => (
+                      <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
+                        <div className="flex justify-between items-start mb-2">
+                          <h4 className="font-medium text-red-800">{classItem.name}</h4>
+                        </div>
+                        <p className="text-sm text-orange-600 mb-1">
+                          <Clock className="h-3 w-3 inline mr-1" />
+                          {classItem.time}
+                        </p>
                       </div>
-                      <p className="text-sm text-orange-600 mb-1">
-                        <Clock className="h-3 w-3 inline mr-1" />
-                        {classItem.time}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
           ))}
         </div>
       </section>
@@ -174,126 +176,7 @@ export default function SchedulePage() {
         </div>
       </section>
 
-      {/* Weekly Schedule */}
-      <section className="py-20 bg-gradient-to-br from-orange-50 to-red-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Weekly Class Schedule</h2>
-            <p className="font-spartan text-lg text-gray-600">Regular classes throughout the week</p>
-          </SmoothReveal>
-
-          <div className="grid gap-6">
-            <SmoothReveal delay={100}>
-              <Card className="bg-white border-orange-200">
-                <CardHeader>
-                  <CardTitle className="font-spartan text-2xl text-[#D5451B]">Monday</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">7:00 AM</span>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Beginner</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Morning Hatha</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Maya • 60 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">12:00 PM</span>
-                        <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Intermediate</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Vinyasa Flow</h4>
-                      <p className="font-spartan text-sm text-gray-600">with James • 75 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">7:00 PM</span>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">All Levels</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Restorative Yoga</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Sarah • 90 min</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="bg-white border-orange-200">
-                <CardHeader>
-                  <CardTitle className="font-spartan text-2xl text-[#D5451B]">Tuesday</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">6:30 AM</span>
-                        <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Intermediate</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Power Yoga</h4>
-                      <p className="font-spartan text-sm text-gray-600">with James • 60 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">10:00 AM</span>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Beginner</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Gentle Yoga</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Sarah • 75 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">6:00 PM</span>
-                        <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Advanced</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Ashtanga Primary</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Maya • 90 min</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="bg-white border-orange-200">
-                <CardHeader>
-                  <CardTitle className="font-spartan text-2xl text-[#D5451B]">Wednesday</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">7:00 AM</span>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">All Levels</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Meditation & Flow</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Maya • 75 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">12:30 PM</span>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Beginner</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Lunch Break Yoga</h4>
-                      <p className="font-spartan text-sm text-gray-600">with Sarah • 45 min</p>
-                    </div>
-                    <div className="p-4 bg-orange-50 rounded-lg">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="font-spartan font-semibold text-[#D5451B]">7:30 PM</span>
-                        <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Intermediate</Badge>
-                      </div>
-                      <h4 className="font-spartan font-medium text-gray-800">Hot Vinyasa</h4>
-                      <p className="font-spartan text-sm text-gray-600">with James • 75 min</p>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-          </div>
-        </div>
-      </section>
-
+      
       {/* Pricing */}
       <section className="py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
