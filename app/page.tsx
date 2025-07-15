@@ -97,7 +97,7 @@ export default function HomePage() {
             <Button
                 size="lg"
                 variant="outline"
-                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">"
+                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
               >
               <Link href="/schedule">Get Started Today</Link>
             </Button>
