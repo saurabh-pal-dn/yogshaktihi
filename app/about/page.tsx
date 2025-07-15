@@ -256,14 +256,7 @@ export default function AboutPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
-                Book Your First Class
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan px-8 py-3 bg-transparent"
-              >
-                Contact Us
+              <Link href="/contact">Contact Us</Link>
               </Button>
             </div>
           </SmoothReveal>
