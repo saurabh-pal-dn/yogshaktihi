@@ -91,22 +91,23 @@ export default function TestimonialsPage() {
 
           {/* Stats Section */}
           <section className="mb-16 bg-white/50 rounded-lg p-8">
-            <div className="grid md:grid-cols-3 gap-8 text-center">
-              <SmoothReveal delay={100}>
-                <div>
-                  <div className="text-3xl font-light text-red-800 mb-2">100% Assured</div>
-                  <div className="text-orange-600">Serving Community</div>
-                </div>
-                <div>
-                  <div className="text-3xl font-light text-red-800 mb-2">4.9/5</div>
-                  <div className="text-orange-600">Average Rating</div>
-                </div>
-                <div>
-                  <div className="text-3xl font-light text-red-800 mb-2">95%</div>
-                  <div className="text-orange-600">Would Recommend</div>
-                </div>
-              </SmoothReveal>
-            </div>
+            <SmoothReveal delay={100}>
+              <div className="grid md:grid-cols-3 gap-8 text-center">
+                  <div>
+                    <div className="text-3xl font-light text-red-800 mb-2">100% Assured</div>
+                    <div className="text-orange-600">Serving Community</div>
+                  </div>
+                  <div>
+                    <div className="text-3xl font-light text-red-800 mb-2">4.9/5</div>
+                    <div className="text-orange-600">Average Rating</div>
+                  </div>
+                  <div>
+                    <div className="text-3xl font-light text-red-800 mb-2">95%</div>
+                    <div className="text-orange-600">Would Recommend</div>
+                  </div>
+              </div>
+            </SmoothReveal>
+
           </section>
 
           {/* Testimonials Grid */}
