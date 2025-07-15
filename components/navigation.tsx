@@ -25,7 +25,7 @@ export function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center space-x-2">
             <Leaf className="h-8 w-8 text-[#D5451B]" />
-            <span className="font-jaini text-2xl text-[#D5451B]">Serenity Yoga</span>
+              <span className="font-league font-bold text-xl text-red-800">Yog</span><span className="font-jaini text-xl font-light text-red-800">Shaktihi</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -39,7 +39,6 @@ export function Navigation() {
                 {item.label}
               </Link>
             ))}
-            <Button className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">Book Class</Button>
           </div>
 
           {/* Mobile menu button */}
@@ -78,14 +77,6 @@ export function Navigation() {
                 {item.label}
               </Link>
             ))}
-            <div className="px-4 pt-2">
-              <Button
-                className="w-full bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan"
-                onClick={() => setIsOpen(false)}
-              >
-                Book Class
-              </Button>
-            </div>
           </div>
         </div>
       </div>

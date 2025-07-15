@@ -15,24 +15,18 @@ export default function HomePage() {
       <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center">
-            <h1 className="font-jaini text-5xl md:text-7xl text-[#D5451B] mb-6">Serenity Yoga</h1>
-            <p className="font-spartan text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto">
-              Where Energy Meets Purpose
-            </p>
-            <p className="font-spartan text-lg text-gray-600 mb-10 max-w-2xl mx-auto">
-              Join us on a journey of mindfulness, strength, and tranquility. Discover the transformative power of yoga
-              in our serene studio.
+            <h1 className="font-spartan text-5xl md:text-6xl font-light text-red-800 mb-6">Where Energy Meets Purpose</h1>
+            <p className="text-xl text-orange-600 mb-8 max-w-2xl mx-auto leading-relaxed">
+              A space to reconnect, rebalance, and rediscover yourself.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
-                Start Your Journey
-              </Button>
+              
               <Button
                 size="lg"
                 variant="outline"
                 className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan px-8 py-3 bg-transparent"
               >
-                View Schedule
+              <Link href="/schedule">Learn More</Link>
               </Button>
             </div>
           </SmoothReveal>
