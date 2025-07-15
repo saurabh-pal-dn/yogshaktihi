@@ -120,8 +120,8 @@ export default function ContactPage() {
           <div className="grid md:grid-cols-3 gap-6">
             <Card className="border-orange-100 bg-white/80 text-center">
               <CardContent className="p-6">
-                <h4 className="font-medium text-red-800 mb-2">First Class Free</h4>
-                <p className="text-sm text-orange-600">Try us out with a complimentary first session</p>
+                <h4 className="font-medium text-red-800 mb-2">Deepen your practice</h4>
+                <p className="text-sm text-orange-600">Deepen your practice</p>
               </CardContent>
             </Card>
             <Card className="border-orange-100 bg-white/80 text-center">

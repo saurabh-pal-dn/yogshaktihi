@@ -111,7 +111,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/priya.jpg?height=200&width=200"
                     alt="Priya Singh"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
