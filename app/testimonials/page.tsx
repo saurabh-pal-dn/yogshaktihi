@@ -75,31 +75,7 @@ export default function TestimonialsPage() {
             </div>
           </section>
 
-          {/* CTA Section */}
-          <section className="text-center bg-white/50 rounded-lg p-12">
-            <SmoothReveal delay={300}>
-        
-            <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Ready to Start Your Journey?</h2>
-            <p className="text-lg text-orange-600 mb-8 max-w-2xl mx-auto">
-              Join our community of practitioners and discover the transformative power of yoga. Your first class is
-              always welcome, and we're here to support you every step of the way.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
-                <Link href="/schedule">View Schedule</Link>
-              </Button>
-              <Button
-                asChild
-                variant="outline"
-                size="lg"
-                className="border-red-600 text-red-600 hover:bg-orange-50 bg-transparent"
-              >
-                <Link href="/contact">Contact Us</Link>
-              </Button>
-            </div>
-            </SmoothReveal>
-
-          </section>
+          
 
           {/* Review Form CTA */}
           <section className="mt-16 text-center">
@@ -283,98 +259,6 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      {/* Success Stories */}
-      <section className="py-20 bg-gradient-to-br from-orange-50 to-red-50">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-6">Transformation Stories</h2>
-            <p className="font-spartan text-lg text-gray-600">Real stories of healing, growth, and discovery</p>
-          </SmoothReveal>
-
-          <div className="space-y-12">
-            <SmoothReveal delay={100}>
-              <Card className="bg-white border-orange-200">
-                <CardContent className="p-8">
-                  <div className="flex flex-col md:flex-row items-start gap-6">
-                    <div className="w-20 h-20 bg-gradient-to-br from-orange-100 to-red-100 rounded-full flex items-center justify-center flex-shrink-0">
-                      <span className="font-spartan text-2xl font-bold text-[#D5451B]">JM</span>
-                    </div>
-                    <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <h3 className="font-spartan text-xl font-semibold text-[#D5451B]">Jessica Martinez</h3>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Weight Loss Journey</Badge>
-                      </div>
-                      <p className="font-spartan text-gray-700 mb-4">
-                        "I started coming to Serenity Yoga as part of my weight loss journey, but I gained so much more
-                        than I expected. Over the past 18 months, I've not only lost 40 pounds but discovered a love for
-                        movement and mindfulness. The supportive community here celebrated every small victory with me,
-                        and now I'm training to become an instructor myself!"
-                      </p>
-                      <div className="flex items-center text-sm text-gray-500">
-                        <span>Member since 2022 • Lost 40 lbs • Now in Teacher Training</span>
-                      </div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="bg-white border-orange-200">
-                <CardContent className="p-8">
-                  <div className="flex flex-col md:flex-row items-start gap-6">
-                    <div className="w-20 h-20 bg-gradient-to-br from-orange-100 to-red-100 rounded-full flex items-center justify-center flex-shrink-0">
-                      <span className="font-spartan text-2xl font-bold text-[#D5451B]">RK</span>
-                    </div>
-                    <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <h3 className="font-spartan text-xl font-semibold text-[#D5451B]">Robert Kim</h3>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Stress Management</Badge>
-                      </div>
-                      <p className="font-spartan text-gray-700 mb-4">
-                        "As a high-stress executive, I was skeptical about yoga at first. But after just a few weeks of
-                        evening classes, I noticed significant improvements in my sleep, focus, and overall well-being.
-                        The meditation techniques I learned here have become essential tools for managing work pressure.
-                        My family says I'm a completely different person - calmer and more present."
-                      </p>
-                      <div className="flex items-center text-sm text-gray-500">
-                        <span>Member since 2021 • Reduced stress levels • Better work-life balance</span>
-                      </div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="bg-white border-orange-200">
-                <CardContent className="p-8">
-                  <div className="flex flex-col md:flex-row items-start gap-6">
-                    <div className="w-20 h-20 bg-gradient-to-br from-orange-100 to-red-100 rounded-full flex items-center justify-center flex-shrink-0">
-                      <span className="font-spartan text-2xl font-bold text-[#D5451B]">MG</span>
-                    </div>
-                    <div className="flex-1">
-                      <div className="flex items-center gap-4 mb-4">
-                        <h3 className="font-spartan text-xl font-semibold text-[#D5451B]">Maria Gonzalez</h3>
-                        <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Chronic Pain Relief</Badge>
-                      </div>
-                      <p className="font-spartan text-gray-700 mb-4">
-                        "After years of chronic back pain from a car accident, I had tried everything - physical
-                        therapy, medications, you name it. The gentle therapeutic yoga classes here, combined with
-                        Sarah's expertise in restorative practices, have given me my life back. I'm now pain-free most
-                        days and have tools to manage flare-ups when they occur."
-                      </p>
-                      <div className="flex items-center text-sm text-gray-500">
-                        <span>Member since 2020 • 90% pain reduction • Medication-free</span>
-                      </div>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-          </div>
-        </div>
-      </section>
 
 
       {/* Footer */}
