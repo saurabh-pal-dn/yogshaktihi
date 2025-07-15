@@ -15,12 +15,7 @@ export default function ContactPage() {
       
 
       <div className="container mx-auto px-4 py-12">
-        <Button asChild variant="ghost" className="mb-8 text-red-700 hover:text-orange-600">
-          <Link href="/">
-            <ArrowLeft className="h-4 w-4 mr-2" />
-            Back to Home
-          </Link>
-        </Button>
+        
 
         {/* Header */}
         <div className="text-center mb-16">
