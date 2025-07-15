@@ -102,7 +102,7 @@ export default function HomePage() {
             Join our welcoming community and discover the peace and strength that yoga brings to your life.
           </p>
           <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
-            <Link href="/contact">Get Started Today</Link>
+            <Link href="/schedule">Get Started Today</Link>
           </Button>
         </div>
       </section>
