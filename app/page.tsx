@@ -101,44 +101,6 @@ export default function HomePage() {
           </SmoothReveal>
         </div>
       </section>
-      
-
-      {/* Testimonial Preview */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <SmoothReveal>
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-12">What Our Students Say</h2>
-          </SmoothReveal>
-
-          <SmoothReveal delay={200}>
-            <Card className="border-orange-200 bg-gradient-to-br from-orange-50 to-red-50">
-              <CardContent className="p-8">
-                <div className="flex justify-center mb-6">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="h-6 w-6 text-[#FF9B45] fill-current" />
-                  ))}
-                </div>
-                <blockquote className="font-spartan text-xl text-gray-700 mb-6 italic">
-                  "Serenity Yoga has transformed my life. The instructors are amazing, and the community is so
-                  welcoming. I've found peace and strength I never knew I had."
-                </blockquote>
-                <cite className="font-spartan text-[#D5451B] font-semibold">— Sarah Johnson</cite>
-              </CardContent>
-            </Card>
-          </SmoothReveal>
-
-          <SmoothReveal className="mt-8" delay={400}>
-            <Link href="/testimonials">
-              <Button
-                variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan bg-transparent"
-              >
-                Read More Reviews
-              </Button>
-            </Link>
-          </SmoothReveal>
-        </div>
-      </section>
 
       {/* Footer */}
       <footer className="bg-[#D5451B] text-white py-12">
