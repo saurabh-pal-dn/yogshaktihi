@@ -20,7 +20,6 @@ export default function HomePage() {
               A space to reconnect, rebalance, and rediscover yourself.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              
               <Button
                 size="lg"
                 variant="outline"
