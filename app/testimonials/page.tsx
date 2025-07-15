@@ -7,20 +7,118 @@ import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function TestimonialsPage() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-5xl md:text-6xl font-bold text-[#D5451B] mb-6">Student Stories</h1>
-            <p className="font-spartan text-xl text-gray-700 max-w-3xl mx-auto">
-              Hear from our amazing community about their transformative yoga journeys
+      <div className="container mx-auto px-4 py-12">
+        {/* Header */}
+          <div className="text-center mb-16">
+            <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">What Our Students Say</h1>
+            <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
+              Hear from our amazing community of practitioners who have found peace, strength, and transformation through
+              yoga at Serenity Yoga.
             </p>
-          </SmoothReveal>
-        </div>
-      </section>
+          </div>
+
+          {/* Stats Section */}
+          <section className="mb-16 bg-white/50 rounded-lg p-8">
+            <div className="grid md:grid-cols-3 gap-8 text-center">
+              <div>
+                <div className="text-3xl font-light text-red-800 mb-2">100% Assured</div>
+                <div className="text-orange-600">Serving Community</div>
+              </div>
+              <div>
+                <div className="text-3xl font-light text-red-800 mb-2">4.9/5</div>
+                <div className="text-orange-600">Average Rating</div>
+              </div>
+              <div>
+                <div className="text-3xl font-light text-red-800 mb-2">95%</div>
+                <div className="text-orange-600">Would Recommend</div>
+              </div>
+            </div>
+          </section>
+
+          {/* Testimonials Grid */}
+          <section className="mb-16">
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {testimonials.map((testimonial, index) => (
+                <Card key={index} className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow">
+                  <CardContent className="p-6">
+                    <div className="flex items-center mb-4">
+                      <img
+                        src={testimonial.image || "/placeholder.svg"}
+                        alt={testimonial.name}
+                        className="w-12 h-12 rounded-full mr-4 object-cover"
+                      />
+                      <div>
+                        <h3 className="font-medium text-red-800">{testimonial.name}</h3>
+                        <p className="text-sm text-orange-600">{testimonial.role}</p>
+                      </div>
+                    </div>
+
+                    <div className="flex mb-3">
+                      {[...Array(testimonial.rating)].map((_, i) => (
+                        <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
+                      ))}
+                    </div>
+
+                    <div className="relative mb-4">
+                      <Quote className="h-6 w-6 text-orange-300 absolute -top-2 -left-1" />
+                      <p className="text-orange-600 pl-6 italic">"{testimonial.text}"</p>
+                    </div>
+
+                    <div className="text-xs text-orange-500 font-medium">Favorite Class: {testimonial.class}</div>
+                  </CardContent>
+                </Card>
+              ))}
+            </div>
+          </section>
+
+          {/* CTA Section */}
+          <section className="text-center bg-white/50 rounded-lg p-12">
+            <SmoothReveal delay={300}>
+        
+            <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Ready to Start Your Journey?</h2>
+            <p className="text-lg text-orange-600 mb-8 max-w-2xl mx-auto">
+              Join our community of practitioners and discover the transformative power of yoga. Your first class is
+              always welcome, and we're here to support you every step of the way.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
+                <Link href="/schedule">View Schedule</Link>
+              </Button>
+              <Button
+                asChild
+                variant="outline"
+                size="lg"
+                className="border-red-600 text-red-600 hover:bg-orange-50 bg-transparent"
+              >
+                <Link href="/contact">Contact Us</Link>
+              </Button>
+            </div>
+            </SmoothReveal delay={300}>
+
+          </section>
+
+          {/* Review Form CTA */}
+          <section className="mt-16 text-center">
+            <SmoothReveal delay={300}>
+            <Card className="border-orange-100 bg-white/80 max-w-2xl mx-auto">
+              <CardContent className="p-8">
+                <h3 className="font-spartan text-2xl font-light text-red-800 mb-4">Share Your Experience</h3>
+                <p className="text-orange-600 mb-6">
+                  Have you practiced with us? We'd love to hear about your journey and how yoga has impacted your life.
+                </p>
+                <Button className="bg-red-600 hover:bg-red-700 text-white">Leave a Review</Button>
+              </CardContent>
+            </Card>
+            </SmoothReveal>
+          </section>
+      </div>
+      
+      
+      
 
       {/* Featured Testimonials */}
       <section className="py-20 bg-white">
@@ -278,74 +376,27 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      {/* Call to Action */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <SmoothReveal>
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-6">Ready to Start Your Own Journey?</h2>
-            <p className="font-spartan text-lg text-gray-600 mb-8">
-              Join our community and discover what yoga can do for you
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button size="lg" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
-                Book Your First Class
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan px-8 py-3 bg-transparent"
-              >
-                Contact Us
-              </Button>
-            </div>
-          </SmoothReveal>
-        </div>
-      </section>
 
       {/* Footer */}
-      <footer className="bg-[#D5451B] text-white py-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-3 gap-8">
-            <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <Leaf className="h-8 w-8 text-[#FF9B45]" />
-                <span className="font-jaini text-2xl">Serenity Yoga</span>
+      <footer className="bg-[#D5451B] text-white py-12 px-4">
+        <div className="container mx-auto">
+          <div className="flex justify-between space-x-10 mb-4">
+            <div className="flex-1">
+              <div>
+                <Leaf className="h-6 w-6" />
+                <span className="font-league font-extrabold text-xl">Yog</span>
+                <span className="font-jaini text-xl font-light">Shaktihi</span>
               </div>
-              <p className="font-spartan text-orange-100">
-                Where Energy Meets Purpose. Join us on a journey of mindfulness and transformation.
-              </p>
+              <p className="text-orange-100">Where Energy Meets Purpose</p>
             </div>
-
-            <div>
-              <h3 className="font-spartan text-lg font-semibold mb-4">Contact Info</h3>
-              <div className="space-y-2 font-spartan text-orange-100">
-                <div className="flex items-center">
-                  <MapPin className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  123 Wellness Street, Peaceful City, PC 12345
-                </div>
-                <div className="flex items-center">
-                  <Phone className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  (555) 123-YOGA
-                </div>
-                <div className="flex items-center">
-                  <Mail className="h-5 w-5 mr-2 text-[#FF9B45]" />
-                  hello@serenityyoga.com
-                </div>
+            <div className="flex-2">
+              <h3 className="text-lg font-medium mb-4">Contact Info</h3>
+              <div className="space-y-2 text-orange-100">
+                <p>＠yogshaktihi</p>
+                <p>📞 +91 76685 10005</p>
+                <p>✉️ info@yogshaktihi.in</p>
               </div>
             </div>
-
-            <div>
-              <h3 className="font-spartan text-lg font-semibold mb-4">Studio Hours</h3>
-              <div className="space-y-1 font-spartan text-orange-100">
-                <div>Monday - Friday: 6:00 AM - 9:00 PM</div>
-                <div>Saturday: 7:00 AM - 7:00 PM</div>
-                <div>Sunday: 8:00 AM - 6:00 PM</div>
-              </div>
-            </div>
-          </div>
-
-          <div className="border-t border-red-400 mt-8 pt-8 text-center font-spartan text-orange-100">
-            <p>&copy; 2024 Serenity Yoga. All rights reserved.</p>
           </div>
         </div>
       </footer>
