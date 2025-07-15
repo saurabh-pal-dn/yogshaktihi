@@ -1,12 +1,58 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import React from "react";
+import Slider from "react-slick";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Leaf, Heart, Users, Award, Phone, Mail, MapPin } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 
+// function AutoPlay() {
+//   const settings = {
+//     dots: true,
+//     infinite: true,
+//     slidesToShow: 3,
+//     slidesToScroll: 1,
+//     autoplay: true,
+//     speed: 2000,
+//     autoplaySpeed: 7000,
+//     cssEase: "linear",
+//   };
+//   return (
+//     <div className="slider-container">
+//       <Slider {...settings}>
+//         <div>
+//           <img src="/about-us/1.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/2.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/3.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/4.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/5.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/6.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/7.JPEG" />
+//         </div>
+//         <div>
+//           <img src="/about-us/8.JPEG" />
+//         </div>
+//       </Slider>
+//     </div>
+//   );
+// }
+
 export default function AboutPage() {
+  // let images = AutoPlay();
   return (
     <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
@@ -60,11 +106,11 @@ export default function AboutPage() {
                 <p>Thank you for being here. Namaste. 🙏</p>
               </div>
             </div>
-            <div className="bg-white/80 rounded-lg p-8">
+            <div className="bg-white/80 rounded-xs p-1">
               <img
-                src="/placeholder.svg?height=400&width=500"
+                src="/about-us/about-us.gif?height=650&width=400"
                 alt="Yoga studio interior"
-                className="w-full h-64 object-cover rounded-lg"
+                className="w-full h-64 object-cover rounded-xs"
               />
             </div>
           </div>
@@ -72,7 +118,6 @@ export default function AboutPage() {
       </section>
 
       {/* Our Philosophy */}
-
       <section className="mb-16 bg-white/50 rounded-lg p-8">
         <SmoothReveal className="text-center mb-16">
           <h2 className="font-spartan text-3xl font-light text-red-800 mb-6 text-center">
@@ -152,7 +197,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/gaurav.jpg?height=200&width=200"
                     alt="Gaurav"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -173,7 +218,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/harshita.jpg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -192,7 +237,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/anamika.jpg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -211,7 +256,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/manhasa.jpg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -231,7 +276,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/deep.jpeg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -250,7 +295,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/aanal.jpg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
@@ -269,7 +314,7 @@ export default function AboutPage() {
               <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
                   <img
-                    src="/placeholder.svg?height=200&width=200"
+                    src="/instructors/virat.jpg?height=200&width=200"
                     alt="Emma Thompson"
                     className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
                   />
