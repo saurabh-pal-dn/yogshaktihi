@@ -117,38 +117,38 @@ export default function SchedulePage() {
       {/* Regular Classes */}
       <section>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <SmoothReveal className="text-center mb-16">
-        <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
-          <Users className="h-8 w-8 mr-3" />
-          Weekly Class Schedule
-        </h2>
-        </SmoothReveal>
-        <div className="grid gap-6">
-          {regularClasses.map((day, index) => (
-            <SmoothReveal delay={100}>
-              <Card key={index} className="border-orange-100 bg-white/80">
-                <CardHeader>
-                  <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    {day.classes.map((classItem, classIndex) => (
-                      <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
-                        <div className="flex justify-between items-start mb-2">
-                          <h4 className="font-medium text-red-800">{classItem.name}</h4>
+          <SmoothReveal className="text-center mb-16">
+          <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
+            <Users className="h-8 w-8 mr-3" />
+            Weekly Class Schedule
+          </h2>
+          </SmoothReveal>
+          <div className="grid gap-6">
+            {regularClasses.map((day, index) => (
+              <SmoothReveal delay={100}>
+                <Card key={index} className="border-orange-100 bg-white/80">
+                  <CardHeader>
+                    <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="grid md:grid-cols-3 gap-4">
+                      {day.classes.map((classItem, classIndex) => (
+                        <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
+                          <div className="flex justify-between items-start mb-2">
+                            <h4 className="font-medium text-red-800">{classItem.name}</h4>
+                          </div>
+                          <p className="text-sm text-orange-600 mb-1">
+                            <Clock className="h-3 w-3 inline mr-1" />
+                            {classItem.time}
+                          </p>
                         </div>
-                        <p className="text-sm text-orange-600 mb-1">
-                          <Clock className="h-3 w-3 inline mr-1" />
-                          {classItem.time}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-          ))}
-        </div>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              </SmoothReveal>
+            ))}
+          </div>
         </div>
 
       </section>
