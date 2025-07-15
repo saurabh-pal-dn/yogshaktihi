@@ -11,6 +11,8 @@ import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function ContactPage() {
   return (
+      <Navigation />
+  
     <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       
 
