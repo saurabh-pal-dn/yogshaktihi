@@ -23,9 +23,9 @@ export default function HomePage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-500 font-spartan px-8 py-3 bg-transparent"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-800 font-spartan px-8 py-3 bg-transparent"
               >
-              <Link href="/schedule">Learn More</Link>
+              <Link href="/about">Learn More</Link>
               </Button>
             </div>
           </SmoothReveal>
@@ -95,7 +95,11 @@ export default function HomePage() {
             <p className="text-lg text-orange-600 mb-8 max-w-xl mx-auto">
               Join our welcoming community and discover the peace and strength that yoga brings to your life.
             </p>
-            <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
+            <Button
+                size="lg"
+                variant="outline"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-800 font-spartan px-8 py-3 bg-transparent"
+              >
               <Link href="/schedule">Get Started Today</Link>
             </Button>
           </SmoothReveal>
