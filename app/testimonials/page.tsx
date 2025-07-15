@@ -107,7 +107,6 @@ export default function TestimonialsPage() {
                   </div>
               </div>
             </SmoothReveal>
-
           </section>
 
           {/* Testimonials Grid */}

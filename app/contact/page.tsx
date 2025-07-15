@@ -9,16 +9,16 @@ import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50 container mx-auto px-4 py-12">
       <Navigation />
 
       {/* Hero Section */}
       <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-5xl md:text-6xl font-bold text-[#D5451B] mb-6">Contact Us</h1>
-            <p className="font-spartan text-xl text-gray-700 max-w-3xl mx-auto">
-              We'd love to hear from you. Get in touch with any questions or to book your first class.
+            <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Get in Touch</h1>
+            <p className="text-xl text-orange-600 max-w-2xl mx-auto leading-relaxed">
+              We'd love to hear from you. Whether you have questions about our classes, want to book a session, we're here for you.
             </p>
           </SmoothReveal>
         </div>
