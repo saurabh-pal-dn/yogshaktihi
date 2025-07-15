@@ -150,19 +150,17 @@ export default function SchedulePage() {
             ))}
           </div>
         </div>
-
       </section>
 
       {/* Special Workshops This Month */}
-      <section className="py-20 bg-white">
+      <section>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
-              <Calendar className="h-8 w-8 mr-3" />
-              Upcoming Workshops and Retreats
-            </h2>
+          <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
+            <Calendar className="h-8 w-8 mr-3" />
+            Upcoming Workshops and Retreats
+          </h2>
           </SmoothReveal>
-
           <div className="grid md:grid-cols-2 gap-6">
             {workshops.map((workshop, index) => (
               <SmoothReveal delay={200}>
