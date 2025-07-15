@@ -9,7 +9,7 @@ import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function ContactPage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50 container mx-auto px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
 
       {/* Hero Section */}
