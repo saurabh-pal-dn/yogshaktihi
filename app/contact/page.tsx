@@ -15,21 +15,20 @@ export default function ContactPage() {
       <Navigation />      
 
       <div className="container mx-auto px-4 py-12">
-        
-
         {/* Header */}
         <div className="text-center mb-16">
+        <SmoothReveal className="text-center">
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Get in Touch</h1>
           <p className="text-xl text-orange-600 max-w-2xl mx-auto leading-relaxed">
             We'd love to hear from you. Whether you have questions about our classes, want to book a session, we're here for you.
           </p>
+          </SmoothReveal>
         </div>
 
         <div className="grid lg:grid-cols-1 gap-6">
           {/* Contact Information */}
           <div className="space-y-8">
-            
-
+          <SmoothReveal className="text-center">
             {/* FAQ */}
             <Card className="border-orange-100 bg-white/80">
               <CardContent className="p-6">
@@ -103,7 +102,7 @@ export default function ContactPage() {
                 </div>
               </CardContent>
             </Card>
-
+          </SmoothReveal
           </div>
         </div>
 
