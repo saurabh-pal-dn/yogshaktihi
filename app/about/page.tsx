@@ -156,6 +156,92 @@ export default function AboutPage() {
                 </CardContent>
               </Card>
             </SmoothReveal>
+
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6 text-center">
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Anamika</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-500, Specializes in Ashtanga, Vinyasa & Prenatal Yoga
+                  </p>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6 text-center">
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Manhasa</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-500, Specializes in Ashtanga, Vinyasa & Sound Healing Sessions
+                  </p>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6 text-center">
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Deep</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-200, Focuses on Hatha, Vinyasa & Ashtanga
+                  </p>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6 text-center">
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Aanal</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-200, Focuses on Hatha, Vinyasa & Ashtanga
+                  </p>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6 text-center">
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Virat</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    Masters in Yoga and RYT-200, Focuses on Ashtanga Vinyasa & Therapeutic Sessions
+                  </p>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+
           </div>
         </div>
       </section>
