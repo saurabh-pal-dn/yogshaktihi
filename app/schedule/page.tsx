@@ -98,7 +98,7 @@ export default function SchedulePage() {
   ]
 
   return (
-    <div className="bg-gradient-to-b from-orange-50 to-red-50 min-h-screen container mx-auto px-4 py-12">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
 
       {/* Hero Section */}
