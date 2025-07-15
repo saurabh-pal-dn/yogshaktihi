@@ -116,7 +116,7 @@ export default function SchedulePage() {
 
       {/* Regular Classes */}
       <section>
-        <SmoothReveal className="text-center mb-16 py-20 bg-white">
+        <SmoothReveal className="text-center mb-16 px">
         <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
           <Users className="h-8 w-8 mr-3" />
           Weekly Class Schedule
