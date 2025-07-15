@@ -99,7 +99,6 @@ export default function HomePage() {
               <Link href="/schedule">Get Started Today</Link>
             </Button>
           </SmoothReveal>
-
         </div>
       </section>
       
