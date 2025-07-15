@@ -36,10 +36,7 @@ export default function HomePage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Why Choose Serenity Yoga?</h2>
-            <p className="font-spartan text-lg text-gray-600 max-w-2xl mx-auto">
-              Experience the perfect blend of traditional wisdom and modern wellness
-            </p>
+            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Why Choose YogShaktihi?</h2>
           </SmoothReveal>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -51,7 +48,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Mindful Practice</h3>
                   <p className="font-spartan text-gray-600">
-                    Connect with your inner self through guided meditation and breathwork
+                    Where movement meets mindfulness.
                   </p>
                 </CardContent>
               </Card>
@@ -65,7 +62,7 @@ export default function HomePage() {
                   </div>
                   <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Expert Instructors</h3>
                   <p className="font-spartan text-gray-600">
-                    Learn from certified yoga teachers with years of experience
+                    Learn from certified yoga teachers with years of experience and passion for wellness.
                   </p>
                 </CardContent>
               </Card>
@@ -77,9 +74,9 @@ export default function HomePage() {
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Leaf className="h-8 w-8 text-[#FF9B45]" />
                   </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Holistic Wellness</h3>
+                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Peronal Guidance</h3>
                   <p className="font-spartan text-gray-600">
-                    Nurture your body, mind, and spirit in our peaceful environment
+                    Come as you are, grow at your pace. Join as per your suitable time in flexible batches.
                   </p>
                 </CardContent>
               </Card>
@@ -88,82 +85,24 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Classes Preview */}
-      <section className="py-20 bg-gradient-to-br from-orange-50 to-red-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Popular Classes</h2>
-            <p className="font-spartan text-lg text-gray-600">Find the perfect class for your journey</p>
+      {/* CTA Section */}
+      <section className="py-16 px-4">
+        <div className="container mx-auto text-center">
+          <SmoothReveal>
+            <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Ready to Begin Your Journey?</h2>
+          </SmoothReveal>
+          <SmoothReveal delay={200}>
+            <p className="text-lg text-orange-600 mb-8 max-w-xl mx-auto">
+              Join our welcoming community and discover the peace and strength that yoga brings to your life.
+            </p>
+            <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
+              <Link href="/schedule">Get Started Today</Link>
+            </Button>
           </SmoothReveal>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <SmoothReveal delay={100}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Beginner</Badge>
-                    <Clock className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Hatha Yoga</h3>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Gentle poses and breathing exercises perfect for beginners
-                  </p>
-                  <div className="flex items-center text-sm text-gray-500">
-                    <Clock className="h-4 w-4 mr-1" />
-                    60 minutes
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Intermediate</Badge>
-                    <Clock className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Vinyasa Flow</h3>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Dynamic sequences that build strength and flexibility
-                  </p>
-                  <div className="flex items-center text-sm text-gray-500">
-                    <Clock className="h-4 w-4 mr-1" />
-                    75 minutes
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
-                <CardContent className="p-6">
-                  <div className="flex items-center justify-between mb-4">
-                    <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">All Levels</Badge>
-                    <Clock className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Restorative Yoga</h3>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Deep relaxation and stress relief through supported poses
-                  </p>
-                  <div className="flex items-center text-sm text-gray-500">
-                    <Clock className="h-4 w-4 mr-1" />
-                    90 minutes
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-          </div>
-
-          <SmoothReveal className="text-center mt-12" delay={400}>
-            <Link href="/schedule">
-              <Button className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
-                View Full Schedule
-              </Button>
-            </Link>
-          </SmoothReveal>
         </div>
       </section>
+      
 
       {/* Testimonial Preview */}
       <section className="py-20 bg-white">
