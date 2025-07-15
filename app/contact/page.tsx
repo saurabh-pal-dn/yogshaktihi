@@ -12,16 +12,6 @@ export default function ContactPage() {
     <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
 
-      {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Get in Touch</h1>
-            <p className="text-xl text-orange-600 max-w-2xl mx-auto leading-relaxed">
-            </p>
-          </SmoothReveal>
-        </div>
-      </section>
       <div className="text-center mb-16 mt-10">
           <SmoothReveal className="text-center">
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Get in Touch</h1>
