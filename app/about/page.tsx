@@ -7,20 +7,20 @@ import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function AboutPage() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
       <Navigation />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div className="text-center mb-16">
           <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-5xl md:text-6xl font-bold text-[#D5451B] mb-6">About Us</h1>
-            <p className="font-spartan text-xl text-gray-700 max-w-3xl mx-auto">
-              Discover the story behind Serenity Yoga and our commitment to your wellness journey
-            </p>
-          </SmoothReveal>
-        </div>
-      </section>
+          <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">About Yogshaktihi</h1>
+          <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
+            A space to reconnect, rebalance, and rediscover yourself.
+          </p>
+        </SmoothReveal>
+
+      </div>
 
       {/* Our Story */}
       <section className="py-20 bg-white">
