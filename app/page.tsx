@@ -1,92 +1,86 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
-import { Leaf, Heart, Users, Calendar } from "lucide-react"
+import { Badge } from "@/components/ui/badge"
+import { Leaf, Heart, Users, Clock, Star, Phone, Mail, MapPin } from "lucide-react"
+import { Navigation } from "@/components/navigation"
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
-      {/* Navigation */}
-      <nav className="bg-white/80 backdrop-blur-sm border-b border-orange-100 sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Leaf className="h-8 w-8 text-orange-600" />
-              <span className="font-league font-bold text-2xl text-red-800">Yog</span> <span className="font-jaini text-2xl font-light text-red-800">Shaktihi</span>
-            </div>
-            <div className="hidden md:flex space-x-8">
-              <Link href="/" className="text-red-700 hover:text-orange-600 transition-colors">
-                Home
-              </Link>
-              <Link href="/about" className="text-red-700 hover:text-orange-600 transition-colors">
-                About
-              </Link>
-              <Link href="/schedule" className="text-red-700 hover:text-orange-600 transition-colors">
-                Schedule
-              </Link>
-              <Link href="/testimonials" className="text-red-700 hover:text-orange-600 transition-colors">
-                Testimonials
-              </Link>
-              <Link href="/contact" className="text-red-700 hover:text-orange-600 transition-colors">
-                Contact
-              </Link>
-            </div>
-          </div>
-        </div>
-      </nav>
+    <div className="min-h-screen bg-white">
+      <Navigation />
 
       {/* Hero Section */}
-      <section className="py-20 px-4">
-        <div className="container mx-auto text-center">
-          <h1 className="font-spartan text-5xl md:text-6xl font-light text-red-800 mb-6">Where Energy Meets Purpose</h1>
-          <p className="text-xl text-orange-600 mb-8 max-w-2xl mx-auto leading-relaxed">
-            A space to reconnect, rebalance, and rediscover yourself.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
-              <Link href="/schedule">View Schedule</Link>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="border-red-600 text-red-600 hover:bg-orange-50 bg-transparent"
-            >
-              <Link href="/about">Learn More</Link>
-            </Button>
+      <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <h1 className="font-jaini text-5xl md:text-7xl text-[#D5451B] mb-6">Serenity Yoga</h1>
+            <p className="font-spartan text-xl md:text-2xl text-gray-700 mb-8 max-w-3xl mx-auto">
+              Where Energy Meets Purpose
+            </p>
+            <p className="font-spartan text-lg text-gray-600 mb-10 max-w-2xl mx-auto">
+              Join us on a journey of mindfulness, strength, and tranquility. Discover the transformative power of yoga
+              in our serene studio.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button size="lg" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
+                Start Your Journey
+              </Button>
+              <Button
+                size="lg"
+                variant="outline"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan px-8 py-3 bg-transparent"
+              >
+                View Schedule
+              </Button>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Features Section */}
-      <section className="py-16 px-4 bg-white/50">
-        <div className="container mx-auto">
-          <h2 className="font-spartan text-3xl font-light text-center text-red-800 mb-12">Why Choose YogShaktihi</h2>
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Why Choose Serenity Yoga?</h2>
+            <p className="font-spartan text-lg text-gray-600 max-w-2xl mx-auto">
+              Experience the perfect blend of traditional wisdom and modern wellness
+            </p>
+          </div>
+
           <div className="grid md:grid-cols-3 gap-8">
-            <Card className="border-orange-100 bg-white/80">
+            <Card className="border-orange-200 hover:shadow-lg transition-shadow">
               <CardContent className="p-8 text-center">
-                <Heart className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-medium text-red-800 mb-3">Mindful Practice</h3>
-                <p className="text-orange-600">
-                  Where movement meets mindfulness.
+                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Heart className="h-8 w-8 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Mindful Practice</h3>
+                <p className="font-spartan text-gray-600">
+                  Connect with your inner self through guided meditation and breathwork
                 </p>
               </CardContent>
             </Card>
-            <Card className="border-orange-100 bg-white/80">
+
+            <Card className="border-orange-200 hover:shadow-lg transition-shadow">
               <CardContent className="p-8 text-center">
-                <Users className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-medium text-red-800 mb-3">Expert Instructors</h3>
-                <p className="text-orange-600">
-                  Learn from certified yoga teachers with years of experience and passion for wellness.
+                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Users className="h-8 w-8 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Expert Instructors</h3>
+                <p className="font-spartan text-gray-600">
+                  Learn from certified yoga teachers with years of experience
                 </p>
               </CardContent>
             </Card>
-            <Card className="border-orange-100 bg-white/80">
+
+            <Card className="border-orange-200 hover:shadow-lg transition-shadow">
               <CardContent className="p-8 text-center">
-                <Calendar className="h-12 w-12 text-orange-600 mx-auto mb-4" />
-                <h3 className="text-xl font-medium text-red-800 mb-3">Personal Guidance</h3>
-                <p className="text-orange-600">
-                  Come as you are, grow at your pace. Join as per your suitable time in flexible batches.
+                <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                  <Leaf className="h-8 w-8 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Holistic Wellness</h3>
+                <p className="font-spartan text-gray-600">
+                  Nurture your body, mind, and spirit in our peaceful environment
                 </p>
               </CardContent>
             </Card>
@@ -94,39 +88,152 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-16 px-4">
-        <div className="container mx-auto text-center">
-          <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Ready to Begin Your Journey?</h2>
-          <p className="text-lg text-orange-600 mb-8 max-w-xl mx-auto">
-            Join our welcoming community and discover the peace and strength that yoga brings to your life.
-          </p>
-          <Button asChild size="lg" className="bg-red-600 hover:bg-red-700 text-white">
-            <Link href="/schedule">Get Started Today</Link>
-          </Button>
+      {/* Classes Preview */}
+      <section className="py-20 bg-gradient-to-br from-orange-50 to-red-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Popular Classes</h2>
+            <p className="font-spartan text-lg text-gray-600">Find the perfect class for your journey</p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <div className="flex items-center justify-between mb-4">
+                  <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">Beginner</Badge>
+                  <Clock className="h-5 w-5 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Hatha Yoga</h3>
+                <p className="font-spartan text-gray-600 mb-4">
+                  Gentle poses and breathing exercises perfect for beginners
+                </p>
+                <div className="flex items-center text-sm text-gray-500">
+                  <Clock className="h-4 w-4 mr-1" />
+                  60 minutes
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <div className="flex items-center justify-between mb-4">
+                  <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Intermediate</Badge>
+                  <Clock className="h-5 w-5 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Vinyasa Flow</h3>
+                <p className="font-spartan text-gray-600 mb-4">Dynamic sequences that build strength and flexibility</p>
+                <div className="flex items-center text-sm text-gray-500">
+                  <Clock className="h-4 w-4 mr-1" />
+                  75 minutes
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-white border-orange-200 hover:shadow-lg transition-shadow">
+              <CardContent className="p-6">
+                <div className="flex items-center justify-between mb-4">
+                  <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200">All Levels</Badge>
+                  <Clock className="h-5 w-5 text-[#FF9B45]" />
+                </div>
+                <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Restorative Yoga</h3>
+                <p className="font-spartan text-gray-600 mb-4">
+                  Deep relaxation and stress relief through supported poses
+                </p>
+                <div className="flex items-center text-sm text-gray-500">
+                  <Clock className="h-4 w-4 mr-1" />
+                  90 minutes
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+
+          <div className="text-center mt-12">
+            <Link href="/schedule">
+              <Button className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
+                View Full Schedule
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonial Preview */}
+      <section className="py-20 bg-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-12">What Our Students Say</h2>
+
+          <Card className="border-orange-200 bg-gradient-to-br from-orange-50 to-red-50">
+            <CardContent className="p-8">
+              <div className="flex justify-center mb-6">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="h-6 w-6 text-[#FF9B45] fill-current" />
+                ))}
+              </div>
+              <blockquote className="font-spartan text-xl text-gray-700 mb-6 italic">
+                "Serenity Yoga has transformed my life. The instructors are amazing, and the community is so welcoming.
+                I've found peace and strength I never knew I had."
+              </blockquote>
+              <cite className="font-spartan text-[#D5451B] font-semibold">— Sarah Johnson</cite>
+            </CardContent>
+          </Card>
+
+          <div className="mt-8">
+            <Link href="/testimonials">
+              <Button
+                variant="outline"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-50 font-spartan bg-transparent"
+              >
+                Read More Reviews
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="bg-red-800 text-white py-12 px-4">
-        <div className="container mx-auto">
-          <div className="flex justify-between space-x-10 mb-4">
-            <div className="flex-1">
-              <div>
-                <Leaf className="h-6 w-6" />
-                <span className="font-league font-extrabold text-xl">Yog</span>
-                <span className="font-jaini text-xl font-light">Shaktihi</span>
+      <footer className="bg-[#D5451B] text-white py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid md:grid-cols-3 gap-8">
+            <div>
+              <div className="flex items-center space-x-2 mb-4">
+                <Leaf className="h-8 w-8 text-[#FF9B45]" />
+                <span className="font-jaini text-2xl">Serenity Yoga</span>
               </div>
-              <p className="text-orange-100">Where Energy Meets Purpose</p>
+              <p className="font-spartan text-orange-100">
+                Where Energy Meets Purpose. Join us on a journey of mindfulness and transformation.
+              </p>
             </div>
-            <div className="flex-2">
-              <h3 className="text-lg font-medium mb-4">Contact Info</h3>
-              <div className="space-y-2 text-orange-100">
-                <p>＠ yogshaktihi</p>
-                <p>📞 +91 76685 10005</p>
-                <p>✉️ info@yogshaktihi.in</p>
+
+            <div>
+              <h3 className="font-spartan text-lg font-semibold mb-4">Contact Info</h3>
+              <div className="space-y-2 font-spartan text-orange-100">
+                <div className="flex items-center">
+                  <MapPin className="h-5 w-5 mr-2 text-[#FF9B45]" />
+                  123 Wellness Street, Peaceful City, PC 12345
+                </div>
+                <div className="flex items-center">
+                  <Phone className="h-5 w-5 mr-2 text-[#FF9B45]" />
+                  (555) 123-YOGA
+                </div>
+                <div className="flex items-center">
+                  <Mail className="h-5 w-5 mr-2 text-[#FF9B45]" />
+                  hello@serenityyoga.com
+                </div>
               </div>
             </div>
+
+            <div>
+              <h3 className="font-spartan text-lg font-semibold mb-4">Studio Hours</h3>
+              <div className="space-y-1 font-spartan text-orange-100">
+                <div>Monday - Friday: 6:00 AM - 9:00 PM</div>
+                <div>Saturday: 7:00 AM - 7:00 PM</div>
+                <div>Sunday: 8:00 AM - 6:00 PM</div>
+              </div>
+            </div>
+          </div>
+
+          <div className="border-t border-red-400 mt-8 pt-8 text-center font-spartan text-orange-100">
+            <p>&copy; 2024 Serenity Yoga. All rights reserved.</p>
           </div>
         </div>
       </footer>
