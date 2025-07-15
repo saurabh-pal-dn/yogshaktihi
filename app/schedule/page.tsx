@@ -6,6 +6,97 @@ import { Navigation } from "@/components/navigation"
 import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function SchedulePage() {
+
+  const workshops = [
+    /*
+    {
+      date: "January 5, 2024",
+      title: "New Year, New You: Intention Setting Workshop",
+      time: "10:00 AM - 12:00 PM",
+      instructor: "Sarah Chen",
+      level: "All Levels",
+      price: "$45",
+      description:
+        "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+    },
+    {
+      date: "January 12, 2024",
+      title: "Restorative Yoga & Sound Bath",
+      time: "7:00 PM - 8:30 PM",
+      instructor: "Michael Rodriguez",
+      level: "Beginner",
+      price: "$35",
+      description: "Deeply relaxing session combining gentle poses with healing sound vibrations.",
+    },
+    */
+    {
+      date: "January 5, 2024",
+      title: "New Workshop coming soon 😊",
+      time: "10:00 AM - 12:00 PM",
+      instructor: "Sarah Chen",
+      level: "All Levels",
+      price: "$45",
+      description:
+        "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+    }
+    
+  ]
+  
+
+  const regularClasses = [
+    {
+      day: "Monday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "10:00 AM - 11:00 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+    {
+      day: "Tuesday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "8:00 AM - 9:00 AM", name: "Morning Rejuvenate", level: "All Levels" },
+        { time: "10:00 AM - 11:00 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+    {
+      day: "Wednesday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "10:00 AM - 11:00 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+    {
+      day: "Thursday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "8:00 AM - 9:00 AM", name: "Morning Rejuvenate", level: "All Levels" },
+        { time: "10:00 AM - 11:00 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+    {
+      day: "Friday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "10:00 AM - 11:00 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+    {
+      day: "Saturday",
+      classes: [
+        { time: "6:30 AM - 7:30 AM", name: "Morning Flow", level: "All Levels" },
+        { time: "8:00 AM - 9:00 AM", name: "Morning Rejuvenate", level: "All Levels" },
+        { time: "4:30 PM - 5:30 PM", name: "Evening Flow", level: "All Levels" },
+        { time: "6:00 PM - 7:00 PM", name: "Evening Rejuvenate", level: "All Levels" },
+      ],
+    },
+  ]
+
   return (
     <div className="min-h-screen bg-white">
       <Navigation />
@@ -14,9 +105,10 @@ export default function SchedulePage() {
       <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-5xl md:text-6xl font-bold text-[#D5451B] mb-6">Class Schedule</h1>
-            <p className="font-spartan text-xl text-gray-700 max-w-3xl mx-auto">
-              Find the perfect class for your schedule and practice level
+            <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Class Schedule</h1>
+            <p className="text-xl text-orange-600 max-w-2xl mx-auto">
+              Find the perfect class for your schedule and practice level. All classes are designed to nurture your mind,
+              body, and spirit.
             </p>
           </SmoothReveal>
         </div>
@@ -26,128 +118,26 @@ export default function SchedulePage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Special Workshops This Month</h2>
-            <p className="font-spartan text-lg text-gray-600">Join us for these unique learning experiences</p>
+            <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
+              <Calendar className="h-8 w-8 mr-3" />
+              Upcoming Workshops and Retreats
+            </h2>
           </SmoothReveal>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <SmoothReveal delay={100}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-2">
-                    <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Workshop</Badge>
-                    <Calendar className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Meditation Intensive</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Deep dive into mindfulness and meditation techniques for inner peace
-                  </p>
-                  <div className="space-y-2 font-spartan text-sm text-gray-500">
-                    <div className="flex items-center">
-                      <Calendar className="h-4 w-4 mr-2" />
-                      January 15, 2024
+          <div className="grid md:grid-cols-2 gap-6">
+            {workshops.map((workshop, index) => (
+              <SmoothReveal delay={200}>
+                <Card key={index} className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow">
+                  <CardHeader>
+                    <div className="flex justify-between items-start mb-2">
+                      <CardTitle className="text-xl text-red-800">{workshop.title}</CardTitle>
                     </div>
-                    <div className="flex items-center">
-                      <Clock className="h-4 w-4 mr-2" />
-                      2:00 PM - 5:00 PM
-                    </div>
-                    <div className="flex items-center">
-                      <Users className="h-4 w-4 mr-2" />
-                      Max 15 participants
-                    </div>
-                  </div>
-                  <div className="mt-4 pt-4 border-t border-orange-100">
-                    <div className="flex items-center justify-between">
-                      <span className="font-spartan font-semibold text-[#D5451B]">$75</span>
-                      <Button size="sm" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                        Book Now
-                      </Button>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-2">
-                    <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Workshop</Badge>
-                    <Calendar className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Arm Balance Mastery</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Build strength and confidence in challenging arm balance poses
-                  </p>
-                  <div className="space-y-2 font-spartan text-sm text-gray-500">
-                    <div className="flex items-center">
-                      <Calendar className="h-4 w-4 mr-2" />
-                      January 22, 2024
-                    </div>
-                    <div className="flex items-center">
-                      <Clock className="h-4 w-4 mr-2" />
-                      1:00 PM - 4:00 PM
-                    </div>
-                    <div className="flex items-center">
-                      <Users className="h-4 w-4 mr-2" />
-                      Max 12 participants
-                    </div>
-                  </div>
-                  <div className="mt-4 pt-4 border-t border-orange-100">
-                    <div className="flex items-center justify-between">
-                      <span className="font-spartan font-semibold text-[#D5451B]">$85</span>
-                      <Button size="sm" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                        Book Now
-                      </Button>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
-                <CardHeader>
-                  <div className="flex items-center justify-between mb-2">
-                    <Badge className="bg-red-100 text-[#D5451B] hover:bg-red-200">Workshop</Badge>
-                    <Calendar className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Yoga Philosophy</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="font-spartan text-gray-600 mb-4">
-                    Explore the ancient wisdom and philosophical foundations of yoga
-                  </p>
-                  <div className="space-y-2 font-spartan text-sm text-gray-500">
-                    <div className="flex items-center">
-                      <Calendar className="h-4 w-4 mr-2" />
-                      January 29, 2024
-                    </div>
-                    <div className="flex items-center">
-                      <Clock className="h-4 w-4 mr-2" />
-                      10:00 AM - 1:00 PM
-                    </div>
-                    <div className="flex items-center">
-                      <Users className="h-4 w-4 mr-2" />
-                      Max 20 participants
-                    </div>
-                  </div>
-                  <div className="mt-4 pt-4 border-t border-orange-100">
-                    <div className="flex items-center justify-between">
-                      <span className="font-spartan font-semibold text-[#D5451B]">$65</span>
-                      <Button size="sm" className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                        Book Now
-                      </Button>
-                    </div>
-                  </div>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
+                  </CardHeader>
+                </Card>
+              </SmoothReveal>
+            ))}
           </div>
+
         </div>
       </section>
 
