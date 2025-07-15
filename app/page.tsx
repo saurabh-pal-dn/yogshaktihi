@@ -23,7 +23,7 @@ export default function HomePage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-800 font-spartan px-8 py-3 bg-transparent"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-600 font-spartan px-8 py-3 bg-transparent"
               >
               <Link href="/about">Learn More</Link>
               </Button>
@@ -98,7 +98,7 @@ export default function HomePage() {
             <Button
                 size="lg"
                 variant="outline"
-                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-800 font-spartan px-8 py-3 bg-transparent"
+                className="border-[#FF9B45] text-[#D5451B] hover:bg-orange-600 font-spartan px-8 py-3 bg-transparent"
               >
               <Link href="/schedule">Get Started Today</Link>
             </Button>
