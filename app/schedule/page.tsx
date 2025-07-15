@@ -1,11 +1,12 @@
-import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Leaf, ArrowLeft, Clock, Users, Calendar } from "lucide-react"
+import { Leaf, Clock, Users, Calendar, Phone, Mail, MapPin } from "lucide-react"
+import { Navigation } from "@/components/navigation"
+import { SmoothReveal } from "@/components/smooth-reveal"
 
 export default function SchedulePage() {
-  
+
   const workshops = [
     /*
     {
@@ -97,110 +98,88 @@ export default function SchedulePage() {
   ]
 
   return (
-    <div className="bg-gradient-to-b from-orange-50 to-red-50 min-h-screen">
-      {/* Navigation */}
-      <nav className="bg-white/80 backdrop-blur-sm border-b border-orange-100 sticky top-0 z-50">
-        <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <Leaf className="h-8 w-8 text-orange-600" />
-              <span className="font-league font-extrabold text-2xl text-red-800">Yog</span>
-              <span className="font-jaini text-2xl font-light text-red-800">Shaktihi</span>
-            </div>
-            <div className="hidden md:flex space-x-8">
-              <Link href="/" className="text-red-700 hover:text-orange-600 transition-colors">
-                Home
-              </Link>
-              <Link href="/about" className="text-red-700 hover:text-orange-600 transition-colors">
-                About
-              </Link>
-              <Link href="/schedule" className="text-red-700 hover:text-orange-600 transition-colors font-medium">
-                Schedule
-              </Link>
-              <Link href="/testimonials" className="text-red-700 hover:text-orange-600 transition-colors">
-                Testimonials
-              </Link>
-              <Link href="/contact" className="text-red-700 hover:text-orange-600 transition-colors">
-                Contact
-              </Link>
-            </div>
-          </div>
+    <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
+      <Navigation />
+
+      {/* Hero Section */}
+      <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SmoothReveal className="text-center">
+            <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Class Schedule</h1>
+            <p className="text-xl text-orange-600 max-w-2xl mx-auto">
+              Find the perfect class for your schedule and practice level. All classes are designed to nurture your mind,
+              body, and spirit.
+            </p>
+          </SmoothReveal>
         </div>
-      </nav>
+      </section>
 
-      <div className="container mx-auto px-4 py-12">
-        <Button asChild variant="ghost" className="mb-8 text-orange-600 hover:text-orange-700">
-          <Link href="/">
-            <ArrowLeft className="h-4 w-4 mr-2" />
-            Back to Home
-          </Link>
-        </Button>
-
-        {/* Header */}
-        <div className="text-center mb-12">
-          <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">Class Schedule</h1>
-          <p className="text-xl text-orange-600 max-w-2xl mx-auto">
-            Find the perfect class for your schedule and practice level. All classes are designed to nurture your mind,
-            body, and spirit.
-          </p>
-        </div>
-
-        {/* Regular Classes */}
-        <section>
+      {/* Regular Classes */}
+      <section>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SmoothReveal className="text-center mb-16">
           <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
             <Users className="h-8 w-8 mr-3" />
             Weekly Class Schedule
           </h2>
+          </SmoothReveal>
           <div className="grid gap-6">
             {regularClasses.map((day, index) => (
-              <Card key={index} className="border-orange-100 bg-white/80">
-                <CardHeader>
-                  <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    {day.classes.map((classItem, classIndex) => (
-                      <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
-                        <div className="flex justify-between items-start mb-2">
-                          <h4 className="font-medium text-red-800">{classItem.name}</h4>
+              <SmoothReveal delay={100}>
+                <Card key={index} className="border-orange-100 bg-white/80">
+                  <CardHeader>
+                    <CardTitle className="text-2xl text-red-800">{day.day}</CardTitle>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="grid md:grid-cols-3 gap-4">
+                      {day.classes.map((classItem, classIndex) => (
+                        <div key={classIndex} className="p-4 bg-orange-50 rounded-lg">
+                          <div className="flex justify-between items-start mb-2">
+                            <h4 className="font-medium text-red-800">{classItem.name}</h4>
+                          </div>
+                          <p className="text-sm text-orange-600 mb-1">
+                            <Clock className="h-3 w-3 inline mr-1" />
+                            {classItem.time}
+                          </p>
                         </div>
-                        <p className="text-sm text-orange-600 mb-1">
-                          <Clock className="h-3 w-3 inline mr-1" />
-                          {classItem.time}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </CardContent>
-              </Card>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+              </SmoothReveal>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-
-
-
-        {/* Special Workshops */}
-        <section className="mt-16">
+      {/* Special Workshops This Month */}
+      <section>
+        <div className="max-w-7xl mx-auto px-4 mt-16 sm:px-6 lg:px-8">
+          <SmoothReveal className="text-center mb-16">
           <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
             <Calendar className="h-8 w-8 mr-3" />
             Upcoming Workshops and Retreats
           </h2>
+          </SmoothReveal>
           <div className="grid md:grid-cols-2 gap-6">
             {workshops.map((workshop, index) => (
-              <Card key={index} className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow">
-                <CardHeader>
-                  <div className="flex justify-between items-start mb-2">
-                    <CardTitle className="text-xl text-red-800">{workshop.title}</CardTitle>
-                  </div>
-                </CardHeader>
-              </Card>
+              <SmoothReveal delay={200}>
+                <Card key={index} className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow">
+                  <CardHeader>
+                    <div className="flex justify-between items-start mb-2">
+                      <CardTitle className="text-xl text-red-800">{workshop.title}</CardTitle>
+                    </div>
+                  </CardHeader>
+                </Card>
+              </SmoothReveal>
             ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* Pricing Info */}
-        <section className="mt-16 bg-white/50 rounded-lg p-8">
+      
+      {/* Pricing */}
+      <section className="mt-16 bg-white/50 rounded-lg p-8">
           <h3 className="text-2xl font-light text-red-800 mb-6 text-center">Class Pricing</h3>
           <div className="grid md:grid-cols-3 gap-6">
             <Card className="border-orange-100 bg-white/80 text-center">
@@ -254,10 +233,9 @@ export default function SchedulePage() {
             
           </div>
         </section>
-      </div>
 
       {/* Footer */}
-      <footer className="bg-red-800 text-white py-12 px-4">
+      <footer className="bg-[#D5451B] text-white py-12 px-4">
         <div className="container mx-auto">
           <div className="flex justify-between space-x-10 mb-4">
             <div className="flex-1">
@@ -271,7 +249,7 @@ export default function SchedulePage() {
             <div className="flex-2">
               <h3 className="text-lg font-medium mb-4">Contact Info</h3>
               <div className="space-y-2 text-orange-100">
-                <p>＠ yogshaktihi</p>
+                <p>＠yogshaktihi</p>
                 <p>📞 +91 76685 10005</p>
                 <p>✉️ info@yogshaktihi.in</p>
               </div>
