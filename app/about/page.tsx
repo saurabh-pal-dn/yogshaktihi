@@ -12,7 +12,7 @@ export default function AboutPage() {
 
       {/* Hero Section */}
 
-      <div className="text-center mb-16">
+      <div className="text-center mb-16 mt-10">
           <SmoothReveal className="text-center">
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">About Yogshaktihi</h1>
           <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
