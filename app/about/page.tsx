@@ -103,64 +103,56 @@ export default function AboutPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
             <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-6">Meet Our Instructors</h2>
-            <p className="font-spartan text-lg text-gray-600">
-              Our experienced teachers are here to guide you on your yoga journey
-            </p>
           </SmoothReveal>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <SmoothReveal delay={100}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
+              <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
-                  <div className="w-24 h-24 bg-gradient-to-br from-orange-100 to-red-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="font-spartan text-2xl font-bold text-[#D5451B]">MP</span>
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Maya Patel</h3>
-                  <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200 mb-3">
-                    Founder & Lead Instructor
-                  </Badge>
-                  <p className="font-spartan text-gray-600 text-sm mb-4">
-                    500-hour RYT with 15 years of experience in Hatha and Vinyasa yoga
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Priya Singh"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Priya</h3>
+                  <p className="text-orange-600 mb-3">Founder & Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-500, Specializes in Ashtanga, Vinyasa, Free Body Movements, Pranayama & Meditation
                   </p>
-                  <div className="flex justify-center">
-                    <Award className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
                 </CardContent>
               </Card>
             </SmoothReveal>
 
             <SmoothReveal delay={200}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
+              <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
-                  <div className="w-24 h-24 bg-gradient-to-br from-orange-100 to-red-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="font-spartan text-2xl font-bold text-[#D5451B]">JL</span>
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">James Liu</h3>
-                  <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200 mb-3">Vinyasa Specialist</Badge>
-                  <p className="font-spartan text-gray-600 text-sm mb-4">
-                    200-hour RYT specializing in dynamic flow sequences and strength building
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Gaurav"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Gaurav</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    Specializes in Hatha Yoga, Handstand, Strength, Flexibility, Balance & Sound Healing Sessions with 10+ years of experience
                   </p>
-                  <div className="flex justify-center">
-                    <Award className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
                 </CardContent>
               </Card>
             </SmoothReveal>
 
             <SmoothReveal delay={300}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
+              <Card className="border-orange-100 bg-white/80">
                 <CardContent className="p-6 text-center">
-                  <div className="w-24 h-24 bg-gradient-to-br from-orange-100 to-red-100 rounded-full mx-auto mb-4 flex items-center justify-center">
-                    <span className="font-spartan text-2xl font-bold text-[#D5451B]">SK</span>
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-2">Sarah Kim</h3>
-                  <Badge className="bg-orange-100 text-[#D5451B] hover:bg-orange-200 mb-3">Restorative Expert</Badge>
-                  <p className="font-spartan text-gray-600 text-sm mb-4">
-                    300-hour RYT focused on therapeutic yoga and stress relief practices
+                  <img
+                    src="/placeholder.svg?height=200&width=200"
+                    alt="Emma Thompson"
+                    className="w-32 h-32 rounded-full mx-auto mb-4 object-cover"
+                  />
+                  <h3 className="text-xl font-medium text-red-800 mb-2">Harshita</h3>
+                  <p className="text-orange-600 mb-3">Yoga Instructor</p>
+                  <p className="text-sm text-orange-600">
+                    RYT-500, Specializes in Ashtanga, Vinyasa & Prenatal Yoga
                   </p>
-                  <div className="flex justify-center">
-                    <Award className="h-5 w-5 text-[#FF9B45]" />
-                  </div>
                 </CardContent>
               </Card>
             </SmoothReveal>
