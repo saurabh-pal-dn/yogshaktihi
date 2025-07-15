@@ -179,79 +179,60 @@ export default function SchedulePage() {
 
       
       {/* Pricing */}
-      <section className="py-20 bg-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Class Packages</h2>
-            <p className="font-spartan text-lg text-gray-600">Choose the package that fits your practice</p>
-          </SmoothReveal>
+      <section className="mt-16 bg-white/50 rounded-lg p-8">
+          <h3 className="text-2xl font-light text-red-800 mb-6 text-center">Class Pricing</h3>
+          <div className="grid md:grid-cols-3 gap-6">
+            <Card className="border-orange-100 bg-white/80 text-center">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-medium text-red-800 mb-2">🧘‍♀️ Group Classes (Online)</h4>
+                <p className="text-lg font-light text-orange-600 mb-2">Per Session - ₹299
+                  <br />
+                  Monthly (12 Sessions) - ₹2,999
+                </p>
+                <p className="text-sm text-orange-600">
+                  👉 Valid for 1 month from the first class
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-orange-100 bg-white/80 text-center">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-medium text-red-800 mb-2">🧘‍♂️ Private Classes (Online)</h4>
+                <p className="text-lg font-light text-orange-600 mb-2">
+                  Per Session - ₹999<br />
+                  8 Sessions - ₹7,499<br />
+                  12 Sessions - ₹10,999<br />
+                  16 Sessions - ₹14,499
+                </p>
+                <p className="text-sm text-orange-600">
+                  
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-orange-100 bg-white/80 text-center">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-medium text-red-800 mb-2">🏡 Private Classes (Offline)</h4>
+                <p className="text-lg font-light text-orange-600 mb-2">
+                  Per Session - ₹1,499
+                  <br />
+                  16 Sessions (Monthly) - ₹19,999</p>
+                <p className="text-sm text-orange-600">
+                </p>
+              </CardContent>
+            </Card>
+            <Card className="border-orange-100 bg-white/80 text-center">
+              <CardContent className="p-6">
+                <h4 className="text-xl font-medium text-red-800 mb-2">🌟 Special Sessions</h4>
+                <p className="text-lg font-light text-orange-600 mb-2">Per Session - ₹999
+                </p>
+                <p className="text-sm text-orange-600">
+                  For (Flexibility / Therapeutic / Strength / Free Body Expression)
+                </p>
+              </CardContent>
+            </Card>
 
-          <div className="grid md:grid-cols-3 gap-8">
-            <SmoothReveal delay={100}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
-                <CardHeader className="text-center">
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Drop-In</CardTitle>
-                  <div className="font-spartan text-3xl font-bold text-gray-800">$25</div>
-                  <p className="font-spartan text-gray-600">per class</p>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-2 font-spartan text-gray-600">
-                    <li>• Single class access</li>
-                    <li>• All equipment provided</li>
-                    <li>• Perfect for trying us out</li>
-                  </ul>
-                  <Button className="w-full mt-6 bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                    Book Now
-                  </Button>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow bg-gradient-to-br from-orange-50 to-red-50">
-                <CardHeader className="text-center">
-                  <Badge className="bg-[#FF9B45] text-white mb-2">Most Popular</Badge>
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Monthly Unlimited</CardTitle>
-                  <div className="font-spartan text-3xl font-bold text-gray-800">$120</div>
-                  <p className="font-spartan text-gray-600">per month</p>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-2 font-spartan text-gray-600">
-                    <li>• Unlimited classes</li>
-                    <li>• Priority booking</li>
-                    <li>• 10% off workshops</li>
-                    <li>• Guest pass included</li>
-                  </ul>
-                  <Button className="w-full mt-6 bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                    Get Started
-                  </Button>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={300}>
-              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
-                <CardHeader className="text-center">
-                  <CardTitle className="font-spartan text-xl text-[#D5451B]">Class Pack</CardTitle>
-                  <div className="font-spartan text-3xl font-bold text-gray-800">$200</div>
-                  <p className="font-spartan text-gray-600">10 classes</p>
-                </CardHeader>
-                <CardContent>
-                  <ul className="space-y-2 font-spartan text-gray-600">
-                    <li>• 10 class credits</li>
-                    <li>• 3-month expiration</li>
-                    <li>• Shareable with family</li>
-                    <li>• Save $50</li>
-                  </ul>
-                  <Button className="w-full mt-6 bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan">
-                    Purchase
-                  </Button>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
+            
           </div>
-        </div>
-      </section>
+        </section>
 
       {/* Footer */}
       <footer className="bg-[#D5451B] text-white py-12 px-4">
