@@ -1,14 +1,14 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import Link from "next/link"
-import { Menu, X, Leaf } from "lucide-react"
-import { Button } from "@/components/ui/button"
+import { useState } from "react";
+import Link from "next/link";
+import { Menu, X, Leaf } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 export function Navigation() {
-  const [isOpen, setIsOpen] = useState(false)
+  const [isOpen, setIsOpen] = useState(false);
 
-  const toggleMenu = () => setIsOpen(!isOpen)
+  const toggleMenu = () => setIsOpen(!isOpen);
 
   const navItems = [
     { href: "/", label: "Home" },
@@ -16,16 +16,21 @@ export function Navigation() {
     { href: "/schedule", label: "Schedule" },
     { href: "/testimonials", label: "Testimonials" },
     { href: "/contact", label: "Contact" },
-  ]
+  ];
 
   return (
     <nav className="bg-white shadow-sm border-b border-orange-100">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2">
+          <Link href="/" className="flex items-center">
             <Leaf className="h-8 w-8 text-[#D5451B]" />
-              <span className="font-league font-bold text-xl text-red-800">Yog</span><span className="font-jaini text-xl font-light text-red-800">Shaktihi</span>
+            <span className="font-league font-bold text-xl text-red-800">
+              Yog
+            </span>
+            <span className="font-jaini text-xl font-light text-red-800">
+              Shaktihi
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -50,7 +55,11 @@ export function Navigation() {
               className="text-[#D5451B] hover:bg-orange-50"
               aria-label="Toggle menu"
             >
-              {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {isOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
             </Button>
           </div>
         </div>
@@ -68,7 +77,9 @@ export function Navigation() {
                 href={item.href}
                 onClick={() => setIsOpen(false)}
                 className={`block px-4 py-3 font-spartan text-gray-700 hover:text-[#D5451B] hover:bg-orange-50 rounded-md transition-all duration-200 transform ${
-                  isOpen ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0"
+                  isOpen
+                    ? "translate-x-0 opacity-100"
+                    : "translate-x-4 opacity-0"
                 }`}
                 style={{
                   transitionDelay: isOpen ? `${index * 50}ms` : "0ms",
@@ -81,5 +92,5 @@ export function Navigation() {
         </div>
       </div>
     </nav>
-  )
+  );
 }
