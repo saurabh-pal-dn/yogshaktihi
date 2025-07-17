@@ -6,6 +6,7 @@ import { Leaf, Star, Quote, Phone, Mail, MapPin } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
+import { createClient } from "@/utils/supabase/server";
 
 export default function TestimonialsPage() {
   const testimonials = [
