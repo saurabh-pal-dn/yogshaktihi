@@ -2,7 +2,6 @@
 const nextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
-    ignoreDuringBuilds: ["/components"],
   },
   typescript: {
     ignoreBuildErrors: true,
