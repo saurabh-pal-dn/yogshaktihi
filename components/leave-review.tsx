@@ -6,6 +6,8 @@ import { Input } from "./ui/input";
 import { Button } from "./ui/button";
 import { createClient } from "@supabase/supabase-js";
 
+const BUTTON_TIMEOUT_IN_MS = 10000;
+
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
@@ -15,6 +17,14 @@ export const handleSubmit = async (event: {
   preventDefault: () => void;
   currentTarget: HTMLFormElement | undefined;
 }) => {
+  const button = document.getElementById("submit");
+  if (!button) return;
+  const originalText = button?.textContent;
+  button.textContent = "Thank you 😊";
+  button.disabled = true;
+  setTimeout(function () {
+    button.textContent = originalText;
+  }, BUTTON_TIMEOUT_IN_MS);
   event.preventDefault();
   const formData: FormData = new FormData(event.currentTarget);
   const data_to_input = {
@@ -25,10 +35,7 @@ export const handleSubmit = async (event: {
     phone_number: formData.get("phone_number") || "",
     email: formData.get("email") || "",
   };
-
-  console.log(data_to_input);
   const { error } = await supabase.from("reviews").insert(data_to_input);
-
   if (error) {
     console.error("Error inserting data:", error?.message);
     return null;
@@ -38,7 +45,7 @@ export const handleSubmit = async (event: {
 
 export function LeaveReview() {
   return (
-    <div className="min-h-screen bg-white">
+    <div className="bg-white">
       <section className="py-2 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Card className="border-orange-200">
@@ -137,6 +144,7 @@ export function LeaveReview() {
                 </div>
                 <Button
                   type="submit"
+                  id="submit"
                   className="bg-red-600 hover:bg-red-700 text-white"
                 >
                   Leave a Review
