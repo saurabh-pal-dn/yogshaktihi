@@ -1,9 +1,10 @@
-import { Button } from "@/components/ui/button";
+"use client";
 import { Card, CardContent } from "@/components/ui/card";
 import { Star, Quote } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
+import { LeaveReview } from "@/components/leave-review";
 
 export default function TestimonialsPage() {
   const testimonials = [
@@ -178,9 +179,7 @@ export default function TestimonialsPage() {
                   Have you practiced with us? We'd love to hear about your
                   journey and how yoga has impacted your life.
                 </p>
-                <Button className="bg-red-600 hover:bg-red-700 text-white">
-                  Leave a Review
-                </Button>
+                <LeaveReview />
               </CardContent>
             </Card>
           </SmoothReveal>
