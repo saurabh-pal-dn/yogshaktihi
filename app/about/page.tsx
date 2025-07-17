@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { Leaf, Heart, Users, Award, Phone, Mail, MapPin } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
+import { Footer } from "@/components/footer";
 
 // function AutoPlay() {
 //   const settings = {
@@ -357,28 +358,7 @@ export default function AboutPage() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#D5451B] text-white py-12 px-4">
-        <div className="container mx-auto">
-          <div className="flex justify-between space-x-10 mb-4">
-            <div className="flex-1">
-              <div>
-                <Leaf className="h-6 w-6" />
-                <span className="font-league font-extrabold text-xl">Yog</span>
-                <span className="font-jaini text-xl font-light">Shaktihi</span>
-              </div>
-              <p className="text-orange-100">Where Energy Meets Purpose</p>
-            </div>
-            <div className="flex-2">
-              <h3 className="text-lg font-medium mb-4">Contact Info</h3>
-              <div className="space-y-2 text-orange-100">
-                <p>＠yogshaktihi</p>
-                <p>📞 +91 76685 10005</p>
-                <p>✉️ info@yogshaktihi.in</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }

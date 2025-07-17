@@ -1,10 +1,11 @@
-import Link from "next/link"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
-import { Leaf, Heart, Users, Clock, Star, Phone, Mail, MapPin } from "lucide-react"
-import { Navigation } from "@/components/navigation"
-import { SmoothReveal } from "@/components/smooth-reveal"
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Badge } from "@/components/ui/badge";
+import { Leaf, Heart, Users } from "lucide-react";
+import { Navigation } from "@/components/navigation";
+import { SmoothReveal } from "@/components/smooth-reveal";
+import { Footer } from "@/components/footer";
 
 export default function HomePage() {
   return (
@@ -15,7 +16,9 @@ export default function HomePage() {
       <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-5xl md:text-6xl font-light text-red-800 mb-6">Where Energy Meets Purpose</h1>
+            <h1 className="font-spartan text-5xl md:text-6xl font-light text-red-800 mb-6">
+              Where Energy Meets Purpose
+            </h1>
             <p className="text-xl text-orange-600 mb-8 max-w-2xl mx-auto leading-relaxed">
               A space to reconnect, rebalance, and rediscover yourself.
             </p>
@@ -23,8 +26,9 @@ export default function HomePage() {
               <Button
                 size="lg"
                 variant="outline"
-                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
-              <Link href="/about">Learn More</Link>
+                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+              >
+                <Link href="/about">Learn More</Link>
               </Button>
             </div>
           </SmoothReveal>
@@ -35,7 +39,9 @@ export default function HomePage() {
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">Why Choose YogShaktihi?</h2>
+            <h2 className="font-spartan text-4xl font-bold text-[#D5451B] mb-4">
+              Why Choose YogShaktihi?
+            </h2>
           </SmoothReveal>
 
           <div className="grid md:grid-cols-3 gap-8">
@@ -45,7 +51,9 @@ export default function HomePage() {
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Heart className="h-8 w-8 text-[#FF9B45]" />
                   </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Mindful Practice</h3>
+                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">
+                    Mindful Practice
+                  </h3>
                   <p className="font-spartan text-gray-600">
                     Where movement meets mindfulness.
                   </p>
@@ -59,9 +67,12 @@ export default function HomePage() {
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Users className="h-8 w-8 text-[#FF9B45]" />
                   </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Expert Instructors</h3>
+                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">
+                    Expert Instructors
+                  </h3>
                   <p className="font-spartan text-gray-600">
-                    Learn from certified yoga teachers with years of experience and passion for wellness.
+                    Learn from certified yoga teachers with years of experience
+                    and passion for wellness.
                   </p>
                 </CardContent>
               </Card>
@@ -73,9 +84,12 @@ export default function HomePage() {
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Leaf className="h-8 w-8 text-[#FF9B45]" />
                   </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">Peronal Guidance</h3>
+                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">
+                    Peronal Guidance
+                  </h3>
                   <p className="font-spartan text-gray-600">
-                    Come as you are, grow at your pace. Join as per your suitable time in flexible batches.
+                    Come as you are, grow at your pace. Join as per your
+                    suitable time in flexible batches.
                   </p>
                 </CardContent>
               </Card>
@@ -88,45 +102,27 @@ export default function HomePage() {
       <section className="py-16 px-4">
         <div className="container mx-auto text-center">
           <SmoothReveal>
-            <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">Ready to Begin Your Journey?</h2>
+            <h2 className="font-spartan text-3xl font-light text-red-800 mb-6">
+              Ready to Begin Your Journey?
+            </h2>
           </SmoothReveal>
           <SmoothReveal delay={200}>
             <p className="text-lg text-orange-600 mb-8 max-w-xl mx-auto">
-              Join our welcoming community and discover the peace and strength that yoga brings to your life.
+              Join our welcoming community and discover the peace and strength
+              that yoga brings to your life.
             </p>
             <Button
-                size="lg"
-                variant="outline"
-                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3">
+              size="lg"
+              variant="outline"
+              className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+            >
               <Link href="/schedule">Get Started Today</Link>
             </Button>
           </SmoothReveal>
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-[#D5451B] text-white py-12 px-4">
-        <div className="container mx-auto">
-          <div className="flex justify-between space-x-10 mb-4">
-            <div className="flex-1">
-              <div>
-                <Leaf className="h-6 w-6" />
-                <span className="font-league font-extrabold text-xl">Yog</span>
-                <span className="font-jaini text-xl font-light">Shaktihi</span>
-              </div>
-              <p className="text-orange-100">Where Energy Meets Purpose</p>
-            </div>
-            <div className="flex-2">
-              <h3 className="text-lg font-medium mb-4">Contact Info</h3>
-              <div className="space-y-2 text-orange-100">
-                <p>＠yogshaktihi</p>
-                <p>📞 +91 76685 10005</p>
-                <p>✉️ info@yogshaktihi.in</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
-  )
+  );
 }
