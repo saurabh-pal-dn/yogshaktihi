@@ -1,15 +1,5 @@
-import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
-import {
-  Leaf,
-  Clock,
-  Users,
-  Calendar,
-  Phone,
-  Mail,
-  MapPin,
-} from "lucide-react";
+import { Clock, Users, Calendar } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
