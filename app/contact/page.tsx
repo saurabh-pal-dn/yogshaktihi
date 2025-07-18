@@ -16,8 +16,8 @@ export default function ContactPage() {
               Get in Touch
             </h1>
             <p className="text-xl text-orange-600 max-w-2xl mx-auto leading-relaxed">
-              We'd love to hear from you. Whether you have questions about our
-              classes, want to book a session, we're here for you.
+              We're here for you. Whether you have any queries related to our
+              classes or want to book a session, feel free to get in touch.
             </p>
           </SmoothReveal>
         </div>
@@ -113,7 +113,7 @@ export default function ContactPage() {
                         Is yoga safe during pregnancy?
                       </p>
                       <p className="text-sm text-orange-600">
-                        Yes—with your doctor's approval. We offer Prenatal Yoga
+                        Yes-with your doctor's approval. We offer Prenatal Yoga
                         classes specifically designed for expectant mothers,
                         focusing on gentle movements, breathwork, and
                         relaxation.

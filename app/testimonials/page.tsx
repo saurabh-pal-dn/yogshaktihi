@@ -9,67 +9,75 @@ import { LeaveReview } from "@/components/leave-review";
 export default function TestimonialsPage() {
   const testimonials = [
     {
-      name: "Jennifer Martinez",
+      name: "Shristi Anand",
       role: "Marketing Manager",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "Serenity Yoga has completely transformed my life. Sarah's classes are incredibly nurturing, and I've found a peace I never knew existed. The community here is like a second family.",
+      text: "Priya has made me a Yoga girly now. What a serene experience!\nYoga se hi hoga. ☺️",
       class: "Vinyasa Flow",
     },
     {
-      name: "David Kim",
+      name: "Aaditya Bhawsar",
+      role: "Marketing Manager",
+      image: "/placeholder.svg?height=100&width=100",
+      rating: 5,
+      text: "An amazing energy! Thank you for your guidance & motivation!♥️",
+      class: "Vinyasa Flow",
+    },
+    {
+      name: "Sashi Kalan",
       role: "Software Engineer",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "As someone who sits at a desk all day, yoga has been a game-changer for my physical and mental health. Michael's restorative classes help me unwind after stressful days.",
+      text: "Thank you for the lovely, lively & mindful session. More love to you♥️♥️",
       class: "Restorative Yoga",
     },
     {
-      name: "Lisa Thompson",
+      name: "Utkarsh Sahu",
       role: "New Mother",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "Emma's prenatal classes were a blessing during my pregnancy. Now I bring my baby to the family yoga sessions. It's wonderful to share this practice with my little one.",
+      text: "It's my first time & I so relaxed now.\nGreat work team!",
       class: "Prenatal & Family Yoga",
     },
     {
-      name: "Robert Chen",
+      name: "Divya Singh",
       role: "Retired Teacher",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "At 65, I thought I was too old to start yoga. The instructors here made me feel welcome and helped me modify poses for my needs. I feel stronger and more flexible than I have in years.",
+      text: "Mind if full of positive energy!\nYogShaktihi has my heart!♥️♥️",
       class: "Gentle Hatha",
     },
     {
-      name: "Amanda Rodriguez",
+      name: "Kishika Mittal",
       role: "College Student",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "The meditation workshops have helped me manage stress and anxiety during my studies. The techniques I've learned here have improved my focus and overall well-being.",
+      text: "Amazing vibes, loved the energy.\nHappy Yoga Day!",
       class: "Meditation Circle",
     },
     {
-      name: "Mark Johnson",
+      name: "Fuzail Azaad",
       role: "Business Owner",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "I was skeptical about yoga at first, but the power yoga classes have given me incredible strength and flexibility. The mental clarity I've gained has improved my business decisions too.",
+      text: "Such a beautiful experience!\nPretty morning,\nBeautiful experience!\nCouldn't have asked for more.♥️",
       class: "Power Yoga",
     },
     {
-      name: "Sarah Williams",
+      name: "Beatriz Freitas",
       role: "Nurse",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "Working in healthcare is demanding, both physically and emotionally. The yin yoga classes help me release tension and find balance. This studio is my sanctuary.",
+      text: "Such a wholesome experience ♥️\nLOVED IT!\nWill be practicing Yoga everyday Now! ♥️",
       class: "Yin Yoga",
     },
     {
-      name: "Carlos Mendez",
+      name: "Mehak Singh",
       role: "Artist",
       image: "/placeholder.svg?height=100&width=100",
       rating: 5,
-      text: "The creative energy in this space is incredible. Yoga has enhanced my artistic practice and helped me connect with my creativity on a deeper level. The community here inspires me daily.",
+      text: "Hi, it was so amazing & relaxing at the same time. Thank you so much! 😊",
       class: "Morning Flow",
     },
   ];
@@ -87,7 +95,7 @@ export default function TestimonialsPage() {
           </h1>
           <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
             Hear from our amazing community of practitioners who have found
-            peace, strength, and transformation through yoga at Serenity Yoga.
+            peace, strength, and transformation through yoga at YogShaktihi.
           </p>
         </div>
 
@@ -156,10 +164,10 @@ export default function TestimonialsPage() {
                         "{testimonial.text}"
                       </p>
                     </div>
-
-                    <div className="text-xs text-orange-500 font-medium">
+                    {/* UNUSED: Favourite class info */}
+                    {/* <div className="text-xs text-orange-500 font-medium">
                       Favorite Class: {testimonial.class}
-                    </div>
+                    </div> */}
                   </CardContent>
                 </Card>
               </SmoothReveal>

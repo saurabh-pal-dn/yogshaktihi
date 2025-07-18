@@ -3,40 +3,39 @@ import { Clock, Users, Calendar } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 
 export default function SchedulePage() {
   const workshops = [
-    /*
     {
-      date: "January 5, 2024",
-      title: "New Year, New You: Intention Setting Workshop",
-      time: "10:00 AM - 12:00 PM",
+      date: "August 9, 2025",
+      title: "Fullmoon - Asana, Pranayama & Meditation",
+      time: "08:30 PM - 10:00 PM",
       instructor: "Sarah Chen",
       level: "All Levels",
-      price: "$45",
-      description:
-        "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+      price: "₹ 2200",
+      venue: "The Immersion Room, Gurgaon",
     },
     {
-      date: "January 12, 2024",
-      title: "Restorative Yoga & Sound Bath",
-      time: "7:00 PM - 8:30 PM",
-      instructor: "Michael Rodriguez",
-      level: "Beginner",
-      price: "$35",
-      description: "Deeply relaxing session combining gentle poses with healing sound vibrations.",
-    },
-    */
-    {
-      date: "January 5, 2024",
-      title: "New Workshop coming soon 😊",
-      time: "10:00 AM - 12:00 PM",
+      date: "August 16, 2025",
+      title: "Dance meditation ft. Hand Pan & Sound Healing",
+      time: "08:30 AM - 10:00 AM",
       instructor: "Sarah Chen",
       level: "All Levels",
-      price: "$45",
-      description:
-        "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+      price: "₹ 3000",
+      venue: "The Immersion Room, Gurgaon",
     },
+    // {
+    //   date: "January 5, 2024",
+    //   title: "New Workshop coming soon 😊",
+    //   time: "10:00 AM - 12:00 PM",
+    //   instructor: "Sarah Chen",
+    //   level: "All Levels",
+    //   price: "$45",
+    //   description:
+    //     "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+    // },
   ];
 
   const regularClasses = [
@@ -258,12 +257,31 @@ export default function SchedulePage() {
                   className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow"
                 >
                   <CardHeader>
-                    <div className="flex justify-between items-start mb-2">
-                      <CardTitle className="text-xl text-red-800">
-                        {workshop.title}
-                      </CardTitle>
+                    <CardTitle className="text-xl text-red-800">
+                      {workshop.title}
+                    </CardTitle>
+                    <div className="flex flex-wrap gap-2 text-sm text-orange-600">
+                      <span className="flex items-center">
+                        <Calendar className="h-4 w-4 mr-1" />
+                        {workshop.date}
+                      </span>
+                      <span className="flex items-center">
+                        <Clock className="h-4 w-4 mr-1" />
+                        {workshop.time}
+                      </span>
                     </div>
                   </CardHeader>
+                  <CardContent>
+                    <div className="flex justify-between">
+                      <p className="text-orange-600 mb-4">{workshop.venue}</p>
+                      <Badge
+                        variant="outline"
+                        className="bg-red-600 text-xs text-white hover:bg-red-700"
+                      >
+                        {workshop.price}
+                      </Badge>
+                    </div>
+                  </CardContent>
                 </Card>
               </SmoothReveal>
             ))}

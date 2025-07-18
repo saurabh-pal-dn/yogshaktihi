@@ -6,10 +6,10 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Serenity Yoga - Where Energy Meets Purpose",
+  title: "YogShaktihi - Where Energy Meets Purpose",
   description:
-    "Join us on a journey of mindfulness, strength, and tranquility. Discover the transformative power of yoga in our serene studio.",
-  generator: "v0.dev",
+    "Join us on a journey of mindfulness, strength, and tranquility. Discover the transformative power of yoga.",
+  generator: "Saurabh Pal",
 };
 
 export default function RootLayout({

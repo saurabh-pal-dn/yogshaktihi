@@ -12,8 +12,10 @@ export function Footer() {
             <p className="text-orange-100">Where Energy Meets Purpose</p>
           </div>
           <div className="flex-2">
-            <h3 className="text-lg font-medium mb-4">Contact Info</h3>
-            <div className="space-y-2 text-orange-100">
+            <h3 className="text-lg font-medium mb-[2px] mt-[4px]">
+              Contact Info
+            </h3>
+            <div className="space-y-0 text-orange-100">
               <div className="flex items-center">
                 <img
                   src="instagram-logo.png"
@@ -22,7 +24,7 @@ export function Footer() {
                   alt="instagram logo"
                   className="rounded-full"
                 />
-                <span>yogshaktihi</span>
+                <span className="ml-[5px]">yogshaktihi</span>
               </div>
               <p>📞 +91 76685 10005</p>
               <p>✉️ info@yogshaktihi.in</p>
