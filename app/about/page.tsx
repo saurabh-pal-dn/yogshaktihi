@@ -6,49 +6,6 @@ import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
 
-// function AutoPlay() {
-//   const settings = {
-//     dots: true,
-//     infinite: true,
-//     slidesToShow: 3,
-//     slidesToScroll: 1,
-//     autoplay: true,
-//     speed: 2000,
-//     autoplaySpeed: 7000,
-//     cssEase: "linear",
-//   };
-//   return (
-//     <div className="slider-container">
-//       <Slider {...settings}>
-//         <div>
-//           <img src="/about-us/1.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/2.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/3.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/4.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/5.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/6.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/7.JPEG" />
-//         </div>
-//         <div>
-//           <img src="/about-us/8.JPEG" />
-//         </div>
-//       </Slider>
-//     </div>
-//   );
-// }
-
 export default function AboutPage() {
   // let images = AutoPlay();
   return (

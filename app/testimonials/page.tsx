@@ -90,6 +90,35 @@ export default function TestimonialsPage() {
       <div className="container mx-auto px-4 py-12">
         {/* Header */}
         <div className="text-center mb-16">
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 justify-center items-center mb-8">
+            {["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp"].map(
+              (img, i) => (
+                <img
+                  key={img}
+                  src={`testimonials/page/${img}`}
+                  className={
+                    `w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-xl object-cover shadow-lg transition-transform duration-500 ease-in-out ` +
+                    `hover:scale-110 hover:rotate-2 hover:shadow-2xl ` +
+                    `animate-fade-in animate-delay-${i * 100}`
+                  }
+                  style={{ animation: `fadeIn 0.8s ease ${i * 0.1}s both` }}
+                  alt={img.split(".")[0]}
+                />
+              )
+            )}
+          </div>
+          <style jsx>{`
+            @keyframes fadeIn {
+              from {
+                opacity: 0;
+                transform: scale(0.95) translateY(20px);
+              }
+              to {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+              }
+            }
+          `}</style>
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">
             What Our Students Say
           </h1>
