@@ -15,7 +15,7 @@ export default function HomePage() {
       <section className="relative bg-gradient-to-br from-orange-50 to-red-50 py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center">
-            <h1 className="font-spartan text-3xl md:text-6xl font-light text-red-800 mb-6">
+            <h1 className="font-spartan text-3xl md:text-6xl font-bold text-red-800 mb-6">
               Where Energy Meets Purpose
             </h1>
             <p className="text-xl text-orange-600 mb-8 max-w-2xl mx-auto leading-relaxed">
@@ -25,7 +25,6 @@ export default function HomePage() {
               <Link href="/about">
                 <Button
                   size="lg"
-                  variant="outline"
                   className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
                 >
                   Learn More
@@ -114,7 +113,6 @@ export default function HomePage() {
             </p>
             <Button
               size="lg"
-              variant="outline"
               className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
             >
               <Link href="/schedule">Get Started Today</Link>

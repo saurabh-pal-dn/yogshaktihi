@@ -11,7 +11,7 @@ export default function TestimonialsPage() {
     {
       name: "Shristi Anand",
       role: "Marketing Manager",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/sa.png?height=100&width=100",
       rating: 5,
       text: "Priya has made me a Yoga girly now. What a serene experience!\nYoga se hi hoga. ☺️",
       class: "Vinyasa Flow",
@@ -19,7 +19,7 @@ export default function TestimonialsPage() {
     {
       name: "Aaditya Bhawsar",
       role: "Marketing Manager",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/ab.png?height=100&width=100",
       rating: 5,
       text: "An amazing energy! Thank you for your guidance & motivation!♥️",
       class: "Vinyasa Flow",
@@ -27,7 +27,7 @@ export default function TestimonialsPage() {
     {
       name: "Sashi Kalan",
       role: "Software Engineer",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/sk.png?height=100&width=100",
       rating: 5,
       text: "Thank you for the lovely, lively & mindful session. More love to you♥️♥️",
       class: "Restorative Yoga",
@@ -35,7 +35,7 @@ export default function TestimonialsPage() {
     {
       name: "Utkarsh Sahu",
       role: "New Mother",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/us.png?height=100&width=100",
       rating: 5,
       text: "It's my first time & I so relaxed now.\nGreat work team!",
       class: "Prenatal & Family Yoga",
@@ -43,7 +43,7 @@ export default function TestimonialsPage() {
     {
       name: "Divya Singh",
       role: "Retired Teacher",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/ds.png?height=100&width=100",
       rating: 5,
       text: "Mind if full of positive energy!\nYogShaktihi has my heart!♥️♥️",
       class: "Gentle Hatha",
@@ -51,7 +51,7 @@ export default function TestimonialsPage() {
     {
       name: "Kishika Mittal",
       role: "College Student",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/km.png?height=100&width=100",
       rating: 5,
       text: "Amazing vibes, loved the energy.\nHappy Yoga Day!",
       class: "Meditation Circle",
@@ -59,7 +59,7 @@ export default function TestimonialsPage() {
     {
       name: "Fuzail Azaad",
       role: "Business Owner",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/fa.png?height=100&width=100",
       rating: 5,
       text: "Such a beautiful experience!\nPretty morning,\nBeautiful experience!\nCouldn't have asked for more.♥️",
       class: "Power Yoga",
@@ -67,7 +67,7 @@ export default function TestimonialsPage() {
     {
       name: "Beatriz Freitas",
       role: "Nurse",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/bf.png?height=100&width=100",
       rating: 5,
       text: "Such a wholesome experience ♥️\nLOVED IT!\nWill be practicing Yoga everyday Now! ♥️",
       class: "Yin Yoga",
@@ -75,7 +75,7 @@ export default function TestimonialsPage() {
     {
       name: "Mehak Singh",
       role: "Artist",
-      image: "/placeholder.svg?height=100&width=100",
+      image: "/testimonials/profile-pictures/ms.png?height=100&width=100",
       rating: 5,
       text: "Hi, it was so amazing & relaxing at the same time. Thank you so much! 😊",
       class: "Morning Flow",

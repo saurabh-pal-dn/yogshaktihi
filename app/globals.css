@@ -92,3 +92,8 @@ body {
     @apply bg-background text-foreground;
   }
 }
+
+.filter-green {
+  filter: invert(48%) sepia(61%) saturate(5140%) hue-rotate(358deg)
+    brightness(95%) contrast(94%);
+}

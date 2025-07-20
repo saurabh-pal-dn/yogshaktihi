@@ -24,7 +24,12 @@ export function Navigation() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <img src="logo-black.svg" height="32" width="32" />
+            <img
+              src="logo-black.svg"
+              height="32"
+              width="32"
+              className="filter-green "
+            />
             <span className="font-league font-bold text-xl text-red-800">
               Yog
             </span>

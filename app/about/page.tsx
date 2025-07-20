@@ -106,9 +106,9 @@ export default function AboutPage() {
             </div>
             <div className="bg-white/80 rounded-xs p-1">
               <img
-                src="/about-us/about-us.gif?height=650&width=400"
+                src="/about-us/about-us-2.gif"
                 alt="Yoga studio interior"
-                className="w-full h-64 object-cover rounded-xs"
+                className="w-screen h-[400px] object-cover rounded-xs"
               />
             </div>
           </div>
