@@ -1,3 +1,4 @@
+"use client";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -31,6 +32,118 @@ export default function HomePage() {
                 </Button>
               </Link>
             </div>
+          </SmoothReveal>
+        </div>
+        {/* Image Gallery Section */}
+        <div className="mt-16 ml-4 mr-4">
+          <SmoothReveal>
+            <div className="overflow-x-auto scrollbar-thin scrollbar-thumb-orange-300 scrollbar-track-orange-100">
+              <div
+                className="flex gap-8 transition-transform duration-500 ease-in-out"
+                style={{ minWidth: "900px" }}
+              >
+                {[
+                  "home/1.webp",
+                  "home/2.webp",
+                  "home/4.webp",
+                  "home/5.webp",
+                  "home/6.webp",
+                  "home/7.webp",
+                  "home/8.webp",
+                  "home/9.webp",
+                  "home/10.webp",
+                  "home/11.webp",
+                  "home/12.webp",
+                ].map((src, idx) => (
+                  <div
+                    key={src}
+                    className="min-w-[300px] h-[220px] rounded-xl overflow-hidden shadow-lg bg-white flex-shrink-0 animate-fade-in image-fade-blur"
+                    style={{
+                      animationDelay: `${idx * 100}ms`,
+                      animationDuration: "800ms",
+                    }}
+                  >
+                    <img
+                      src={src}
+                      alt={`Yoga ${idx + 1}`}
+                      className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                      data-idx={idx}
+                    />
+                  </div>
+                ))}
+              </div>
+            </div>
+            <style jsx>{`
+              @keyframes fade-in {
+                from {
+                  opacity: 0;
+                  transform: translateY(30px) scale(0.95);
+                }
+                to {
+                  opacity: 1;
+                  transform: translateY(0) scale(1);
+                }
+              }
+              .animate-fade-in {
+                animation-name: fade-in;
+                animation-fill-mode: both;
+              }
+              /* Custom scrollbar styles */
+              .scrollbar-thin {
+                scrollbar-width: thin;
+              }
+              .scrollbar-thumb-orange-300::-webkit-scrollbar-thumb {
+                background: #fdba74;
+                border-radius: 8px;
+              }
+              .scrollbar-track-orange-100::-webkit-scrollbar-track {
+                background: #fff7ed;
+                border-radius: 8px;
+              }
+              .overflow-x-auto::-webkit-scrollbar {
+                height: 8px;
+              }
+              /* Fade and blur images out of frame */
+              .image-fade-blur {
+                transition:
+                  filter 0.4s,
+                  opacity 0.4s;
+              }
+              .image-fade-blur.out-of-frame {
+                filter: blur(6px) grayscale(60%);
+                opacity: 0.4;
+              }
+            `}</style>
+            <script
+              dangerouslySetInnerHTML={{
+                __html: `
+                (() => {
+                  function updateImageFocus() {
+                    const images = document.querySelectorAll('.image-fade-blur');
+                    images.forEach(img => {
+                      const rect = img.getBoundingClientRect();
+                      const inFrame =
+                        rect.right > 0 &&
+                        rect.left < window.innerWidth &&
+                        rect.left + rect.width > 0 &&
+                        rect.right - rect.width < window.innerWidth;
+                      if (inFrame) {
+                        img.classList.remove('out-of-frame');
+                      } else {
+                        img.classList.add('out-of-frame');
+                      }
+                    });
+                  }
+                  const container = document.querySelector('.overflow-x-auto');
+                  if (container) {
+                    container.addEventListener('scroll', updateImageFocus);
+                    window.addEventListener('resize', updateImageFocus);
+                    setTimeout(updateImageFocus, 100);
+                  }
+                })();
+              `,
+              }}
+            />
           </SmoothReveal>
         </div>
       </section>
@@ -111,12 +224,14 @@ export default function HomePage() {
               Join our welcoming community and discover the peace and strength
               that yoga brings to your life.
             </p>
-            <Button
-              size="lg"
-              className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
-            >
-              <Link href="/schedule">Get Started Today</Link>
-            </Button>
+            <Link href="/schedule">
+              <Button
+                size="lg"
+                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+              >
+                Get Started Today
+              </Button>
+            </Link>
           </SmoothReveal>
         </div>
       </section>

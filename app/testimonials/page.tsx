@@ -90,14 +90,21 @@ export default function TestimonialsPage() {
       <div className="container mx-auto px-4 py-12">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 justify-center items-center mb-8">
+          <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">
+            What Our Students Say
+          </h1>
+          <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
+            Hear from our amazing community of practitioners who have found
+            peace, strength, and transformation through yoga at YogShaktihi.
+          </p>
+          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 justify-center items-center mb-8 mt-8">
             {["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp"].map(
               (img, i) => (
                 <img
                   key={img}
                   src={`testimonials/page/${img}`}
                   className={
-                    `w-32 h-32 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-xl object-cover shadow-lg transition-transform duration-500 ease-in-out ` +
+                    `mx-auto w-24 h-24 md:w-40 md:h-40 lg:w-48 lg:h-48 rounded-xl object-cover shadow-lg transition-transform duration-500 ease-in-out ` +
                     `hover:scale-110 hover:rotate-2 hover:shadow-2xl ` +
                     `animate-fade-in animate-delay-${i * 100}`
                   }
@@ -119,13 +126,6 @@ export default function TestimonialsPage() {
               }
             }
           `}</style>
-          <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">
-            What Our Students Say
-          </h1>
-          <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
-            Hear from our amazing community of practitioners who have found
-            peace, strength, and transformation through yoga at YogShaktihi.
-          </p>
         </div>
 
         {/* Stats Section */}
