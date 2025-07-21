@@ -7,6 +7,21 @@ import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
 
+const images = [
+  "home/1.webp",
+  "home/2.webp",
+  "home/3.webp",
+  "home/4.webp",
+  "home/5.webp",
+  "home/6.webp",
+  "home/7.webp",
+  "home/8.webp",
+  "home/9.webp",
+  "home/10.webp",
+  "home/11.webp",
+  "home/12.webp",
+];
+
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-white">
@@ -42,22 +57,10 @@ export default function HomePage() {
                 className="flex gap-8 transition-transform duration-500 ease-in-out"
                 style={{ minWidth: "900px" }}
               >
-                {[
-                  "home/1.webp",
-                  "home/2.webp",
-                  "home/4.webp",
-                  "home/5.webp",
-                  "home/6.webp",
-                  "home/7.webp",
-                  "home/8.webp",
-                  "home/9.webp",
-                  "home/10.webp",
-                  "home/11.webp",
-                  "home/12.webp",
-                ].map((src, idx) => (
+                {images.map((src, idx) => (
                   <div
                     key={src}
-                    className="min-w-[300px] h-[220px] rounded-xl overflow-hidden shadow-lg bg-white flex-shrink-0 animate-fade-in image-fade-blur"
+                    className="min-w-[300px] h-[420px] rounded-xl overflow-hidden shadow-lg bg-white flex-shrink-0 animate-fade-in image-fade-blur"
                     style={{
                       animationDelay: `${idx * 100}ms`,
                       animationDuration: "800ms",
