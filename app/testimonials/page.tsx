@@ -34,7 +34,7 @@ export default function TestimonialsPage() {
     },
     {
       name: "Utkarsh Sahu",
-      role: "New Mother",
+      role: "IT Manager",
       image: "/testimonials/profile-pictures/us.png?height=100&width=100",
       rating: 5,
       text: "It's my first time & I so relaxed now.\nGreat work team!",
