@@ -1,3 +1,4 @@
+"use client";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import React from "react";
@@ -5,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
+import { Slideshow } from "@/components/slideshow";
 
 export default function AboutPage() {
   // let images = AutoPlay();
@@ -14,7 +16,7 @@ export default function AboutPage() {
 
       {/* Hero Section */}
 
-      <div className="text-center mb-16 mt-10">
+      <div className="text-center mb-16 mt-10 ">
         <SmoothReveal className="text-center">
           <h1 className="font-spartan text-4xl md:text-5xl font-light text-red-800 mb-6">
             About Yogshaktihi
@@ -26,7 +28,7 @@ export default function AboutPage() {
       </div>
 
       {/* Our Story */}
-      <section className="mb-16">
+      <section className="mb-16 ml-8 mr-8">
         <SmoothReveal className="text-center mb-16">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -62,10 +64,17 @@ export default function AboutPage() {
               </div>
             </div>
             <div className="bg-white/80 rounded-xs p-1">
-              <img
-                src="/about-us/about-us-2.gif"
-                alt="Yoga studio interior"
-                className="w-screen h-[400px] object-cover rounded-xs"
+              {/* Simple Slideshow */}
+              <Slideshow
+                images={[
+                  "/about-us/1.webp",
+                  "/about-us/2.webp",
+                  "/about-us/3.webp",
+                  "/about-us/4.webp",
+                  "/about-us/5.webp",
+                  "/about-us/6.webp",
+                ]}
+                interval={3000}
               />
             </div>
           </div>

@@ -98,7 +98,7 @@ export default function TestimonialsPage() {
             peace, strength, and transformation through yoga at YogShaktihi.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 justify-center items-center mb-8 mt-8">
-            {["1.webp", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp"].map(
+            {["1.jpg", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp"].map(
               (img, i) => (
                 <img
                   key={img}
