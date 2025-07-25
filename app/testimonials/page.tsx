@@ -95,7 +95,7 @@ export default function TestimonialsPage() {
           </h1>
           <p className="text-xl text-orange-600 max-w-3xl mx-auto leading-relaxed">
             Hear from our amazing community of practitioners who have found
-            peace, strength, and transformation through yoga at YogShaktihi.
+            peace, strength, and transformation through Yoga at YogShaktihi.
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 justify-center items-center mb-8 mt-8">
             {["1.jpg", "2.webp", "3.webp", "4.webp", "5.webp", "6.webp"].map(
