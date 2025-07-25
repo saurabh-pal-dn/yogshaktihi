@@ -39,7 +39,7 @@ export default function HomePage() {
               <Link href="/about">
                 <Button
                   size="lg"
-                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white text-lg font-spartan px-8 py-3"
                 >
                   Learn More
                 </Button>
@@ -228,7 +228,7 @@ export default function HomePage() {
             <Link href="/schedule">
               <Button
                 size="lg"
-                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+                className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3 text-lg"
               >
                 Get Started Today
               </Button>

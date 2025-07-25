@@ -5,6 +5,7 @@ import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import Link from "next/link";
 
 export default function SchedulePage() {
   const workshops = [
@@ -191,6 +192,16 @@ export default function SchedulePage() {
               Find the perfect class for your schedule and practice level. All
               classes are designed to nurture your mind, body, and spirit.
             </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="https://wa.me/917039309379">
+                <Button
+                  size="lg"
+                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white text-lg font-spartan px-8 py-3 mt-4"
+                >
+                  Book Now
+                </Button>
+              </Link>
+            </div>
           </SmoothReveal>
         </div>
       </section>
@@ -199,7 +210,7 @@ export default function SchedulePage() {
       <section>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SmoothReveal className="text-center mb-16">
-            <h2 className="font-spartan text-3xl font-light text-red-800 mb-8 flex items-center">
+            <h2 className="font-spartan text-3xl font-light text-red-800 flex items-center">
               <Users className="h-8 w-8 mr-3" />
               Weekly Class Schedule
             </h2>
@@ -214,7 +225,7 @@ export default function SchedulePage() {
                     </CardTitle>
                   </CardHeader>
                   <CardContent>
-                    <div className="grid md:grid-cols-3 gap-4">
+                    <div className="grid md:grid-cols-4 gap-4">
                       {day.classes.map((classItem, classIndex) => (
                         <div
                           key={classIndex}

@@ -2,6 +2,8 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 export default function ContactPage() {
   return (
@@ -19,6 +21,16 @@ export default function ContactPage() {
               We're here for you. Whether you have any queries related to our
               classes or want to book a session, feel free to get in touch.
             </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Link href="https://wa.me/917039309379">
+                <Button
+                  size="lg"
+                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white text-lg font-spartan px-8 py-3 mt-4"
+                >
+                  Book Now
+                </Button>
+              </Link>
+            </div>
           </SmoothReveal>
         </div>
 
@@ -127,6 +139,28 @@ export default function ContactPage() {
                         Even practicing 2-3 times a week can bring noticeable
                         benefits. Daily practice, even short sessions, can
                         enhance flexibility, strength, and mental clarity.
+                      </p>
+                    </div>
+                  </div>
+
+                  <h3 className="font-spartan text-xl font-medium text-red-800 mb-4 mt-8">
+                    Our Policy
+                  </h3>
+                  <div className="space-y-4">
+                    <div>
+                      <p className="font-medium text-red-800 mb-1">
+                        Please Note
+                      </p>
+                      <p className="text-sm text-orange-600">
+                        Prices may vary depending on individual's health history
+                        <br />
+                        No refund policy 🚫
+                        <br /> You can reschedule up to 1 day in advance (within
+                        package validity)
+                        <br />
+                        🌸 Thank you for being part of our yoga journey!
+                        <br />
+                        Hari Om!🙏🏽
                       </p>
                     </div>
                   </div>

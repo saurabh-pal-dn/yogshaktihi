@@ -312,7 +312,7 @@ export default function AboutPage() {
               <Link href="/contact ">
                 <Button
                   size="lg"
-                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white font-spartan px-8 py-3"
+                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white text-lg font-spartan px-8 py-3"
                 >
                   Contact Us
                 </Button>
