@@ -10,15 +10,13 @@ import { Footer } from "@/components/footer";
 const images = [
   "home/1.webp",
   "home/2.jpg",
-  "home/3.webp",
   "home/4.webp",
   "home/5.webp",
   "home/6.jpeg",
-  "home/7.webp",
-  "home/8.webp",
+  "home/7.jpg",
   "home/9.webp",
+  "home/3.jpg",
   "home/10.jpeg",
-  "home/11.webp",
   "home/12.webp",
 ];
 
@@ -60,7 +58,7 @@ export default function HomePage() {
                 {images.map((src, idx) => (
                   <div
                     key={src}
-                    className="min-w-[300px] h-[420px] rounded-xl overflow-hidden shadow-lg bg-white flex-shrink-0 animate-fade-in image-fade-blur"
+                    className="relative min-w-[300px] h-[420px] rounded-xl overflow-hidden shadow-lg bg-white flex-shrink-0 animate-fade-in image-fade-blur"
                     style={{
                       animationDelay: `${idx * 100}ms`,
                       animationDuration: "800ms",
@@ -69,7 +67,7 @@ export default function HomePage() {
                     <img
                       src={src}
                       alt={`Yoga ${idx + 1}`}
-                      className="w-full h-full object-cover transition-transform duration-300 hover:scale-105"
+                      className="absolute w-full h-full object-cover transition-transform duration-300 hover:scale-105"
                       data-idx={idx}
                     />
                   </div>
