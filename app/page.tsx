@@ -160,24 +160,7 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-3 gap-8">
             <SmoothReveal delay={100}>
-              <Card className="border-orange-200 bg-[#fff5ef] hover:shadow-lg transition-shadow">
-                <CardContent className="p-8 text-center">
-                  <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                    <Leaf className="h-8 w-8 text-[#FF9B45]" />
-                  </div>
-                  <h3 className="font-spartan text-xl font-semibold text-[#D5451B] mb-4">
-                    Personal Guidance
-                  </h3>
-                  <p className="font-spartan text-gray-600">
-                    Come as you are, grow at your pace. Join as per your
-                    suitable time in flexible batches.
-                  </p>
-                </CardContent>
-              </Card>
-            </SmoothReveal>
-
-            <SmoothReveal delay={200}>
-              <Card className="border-orange-200 bg-[#fff5ef] hover:shadow-lg transition-shadow">
+              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
                 <CardContent className="p-8 text-center">
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Leaf className="h-8 w-8 text-[#FF9B45]" />
@@ -210,7 +193,7 @@ export default function HomePage() {
             </SmoothReveal>
 
             <SmoothReveal delay={300}>
-              <Card className="border-orange-200   hover:shadow-lg transition-shadow">
+              <Card className="border-orange-200 hover:shadow-lg transition-shadow">
                 <CardContent className="p-8 text-center">
                   <div className="w-16 h-16 bg-orange-100 rounded-full flex items-center justify-center mx-auto mb-6">
                     <Users className="h-8 w-8 text-[#FF9B45]" />
