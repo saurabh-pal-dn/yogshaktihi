@@ -2,8 +2,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
-import Link from "next/link";
-import { Button } from "@/components/ui/button";
 
 export default function ContactPage() {
   return (
@@ -21,16 +19,6 @@ export default function ContactPage() {
               We're here for you. Whether you have any queries related to our
               classes or want to book a session, feel free to get in touch.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="https://wa.me/917039309379">
-                <Button
-                  size="lg"
-                  className="bg-[#D5451B] hover:bg-[#B8391A] text-white text-lg font-spartan px-8 py-3 mt-4"
-                >
-                  Book Now
-                </Button>
-              </Link>
-            </div>
           </SmoothReveal>
         </div>
 
