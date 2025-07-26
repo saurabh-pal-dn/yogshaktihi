@@ -166,15 +166,15 @@ export default function TestimonialsPage() {
                       <img
                         src={testimonial.image || "/placeholder.svg"}
                         alt={testimonial.name}
-                        className="w-12 h-12 rounded-full mr-4 object-cover"
+                        className="w-12 h-12 rounded-full mr-2 object-cover"
                       />
                       <div>
-                        <h3 className="font-medium text-red-800">
+                        <h3 className="font-medium text-lg text-red-800">
                           {testimonial.name}
                         </h3>
-                        <p className="text-sm text-orange-600">
+                        {/* <p className="text-sm text-orange-600">
                           {testimonial.role}
-                        </p>
+                        </p> */}
                       </div>
                     </div>
 
