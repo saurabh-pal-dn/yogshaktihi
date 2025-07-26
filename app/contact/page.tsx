@@ -35,7 +35,6 @@ export default function ContactPage() {
         </div>
 
         <div className="grid lg:grid-cols-1 gap-6">
-          {/* Contact Information */}
           <div className="space-y-8">
             <SmoothReveal delay={300}>
               {/* FAQ */}
@@ -142,25 +141,29 @@ export default function ContactPage() {
                       </p>
                     </div>
                   </div>
+                </CardContent>
+              </Card>
+            </SmoothReveal>
+          </div>
+        </div>
 
-                  <h3 className="font-spartan text-xl font-medium text-red-800 mb-4 mt-8">
-                    Our Policy
+        <div className="grid lg:grid-cols-1 gap-6 mt-4">
+          <div className="space-y-8">
+            <SmoothReveal delay={300}>
+              <Card className="border-orange-100 bg-white/80">
+                <CardContent className="p-6">
+                  <h3 className="font-spartan text-xl font-medium text-red-800 mb-4">
+                    📌 Please Note!
                   </h3>
                   <div className="space-y-4">
                     <div>
-                      <p className="font-medium text-red-800 mb-1">
-                        Please Note
-                      </p>
                       <p className="text-sm text-orange-600">
-                        Prices may vary depending on individual's health history
+                        • Prices may vary depending on individual's health
+                        history
                         <br />
-                        No refund policy 🚫
-                        <br /> You can reschedule up to 1 day in advance (within
-                        package validity)
-                        <br />
-                        🌸 Thank you for being part of our yoga journey!
-                        <br />
-                        Hari Om!🙏🏽
+                        • No refund policy 🚫
+                        <br /> • You can reschedule your class at least 1 day
+                        prior (within package validity)
                       </p>
                     </div>
                   </div>

@@ -83,7 +83,7 @@ export default function AboutPage() {
 
       {/* Our Philosophy */}
       <section className="mb-16 bg-white/50 rounded-lg p-8">
-        <SmoothReveal className="text-center mb-16">
+        <SmoothReveal className="text-center">
           <h2 className="font-spartan text-3xl font-light text-red-800 mb-6 text-center">
             Our Philosophy
           </h2>
