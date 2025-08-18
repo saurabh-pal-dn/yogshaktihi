@@ -9,34 +9,35 @@ import Link from "next/link";
 
 export default function SchedulePage() {
   const workshops = [
-    {
-      date: "August 9, 2025",
-      title: "Fullmoon - Asana, Pranayama & Meditation",
-      time: "08:30 PM - 10:00 PM",
-      instructor: "Sarah Chen",
-      level: "All Levels",
-      price: "₹ 2200",
-      venue: "The Immersion Room, Gurgaon",
-    },
-    {
-      date: "August 16, 2025",
-      title: "Dance meditation ft. Hand Pan & Sound Healing",
-      time: "08:30 AM - 10:00 AM",
-      instructor: "Sarah Chen",
-      level: "All Levels",
-      price: "₹ 3000",
-      venue: "The Immersion Room, Gurgaon",
-    },
     // {
-    //   date: "January 5, 2024",
-    //   title: "New Workshop coming soon 😊",
-    //   time: "10:00 AM - 12:00 PM",
+    //   date: "August 9, 2025",
+    //   title: "Fullmoon - Asana, Pranayama & Meditation",
+    //   time: "08:30 PM - 10:00 PM",
     //   instructor: "Sarah Chen",
     //   level: "All Levels",
-    //   price: "$45",
-    //   description:
-    //     "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+    //   price: "₹ 2200",
+    //   venue: "The Immersion Room, Gurgaon",
     // },
+    // {
+    //   date: "August 16, 2025",
+    //   title: "Dance meditation ft. Hand Pan & Sound Healing",
+    //   time: "08:30 AM - 10:00 AM",
+    //   instructor: "Sarah Chen",
+    //   level: "All Levels",
+    //   price: "₹ 3000",
+    //   venue: "The Immersion Room, Gurgaon",
+    // },
+    {
+      date: "January 5, 2024",
+      title: "New Workshop coming soon 😊",
+      time: "10:00 AM - 12:00 PM",
+      instructor: "Sarah Chen",
+      level: "All Levels",
+      price: "$45",
+      venue: "TBD",
+      description:
+        "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
+    },
   ];
 
   const regularClasses = [
