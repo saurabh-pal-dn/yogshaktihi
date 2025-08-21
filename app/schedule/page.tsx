@@ -272,7 +272,7 @@ export default function SchedulePage() {
                     <CardTitle className="text-xl text-red-800">
                       {workshop.title}
                     </CardTitle>
-                    <div className="flex flex-wrap gap-2 text-sm text-orange-600">
+                    {/* <div className="flex flex-wrap gap-2 text-sm text-orange-600">
                       <span className="flex items-center">
                         <Calendar className="h-4 w-4 mr-1" />
                         {workshop.date}
@@ -281,9 +281,9 @@ export default function SchedulePage() {
                         <Clock className="h-4 w-4 mr-1" />
                         {workshop.time}
                       </span>
-                    </div>
+                    </div> */}
                   </CardHeader>
-                  <CardContent>
+                  {/* <CardContent>
                     <div className="flex justify-between">
                       <p className="text-orange-600 mb-4">{workshop.venue}</p>
                       <Badge
@@ -293,7 +293,7 @@ export default function SchedulePage() {
                         {workshop.price}
                       </Badge>
                     </div>
-                  </CardContent>
+                  </CardContent> */}
                 </Card>
               </SmoothReveal>
             ))}
