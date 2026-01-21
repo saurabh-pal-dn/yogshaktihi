@@ -28,13 +28,13 @@ export default function SchedulePage() {
     //   venue: "The Immersion Room, Gurgaon",
     // },
     {
-      date: "January 5, 2024",
-      title: "New Workshop coming soon 😊",
-      time: "10:00 AM - 12:00 PM",
+      date: "January 31 | SAT",
+      title: "Asana-Pranayama-Meditation",
+      time: "08:00 AM - 09:30 PM",
       instructor: "Sarah Chen",
       level: "All Levels",
-      price: "$45",
-      venue: "TBD",
+      price: "₹ 349",
+      venue: "Online",
       description:
         "Start the year with clarity and purpose. Learn to set meaningful intentions through yoga and meditation.",
     },
@@ -272,28 +272,32 @@ export default function SchedulePage() {
                     <CardTitle className="text-xl text-red-800">
                       {workshop.title}
                     </CardTitle>
-                    {/* <div className="flex flex-wrap gap-2 text-sm text-orange-600">
-                      <span className="flex items-center">
-                        <Calendar className="h-4 w-4 mr-1" />
-                        {workshop.date}
-                      </span>
-                      <span className="flex items-center">
-                        <Clock className="h-4 w-4 mr-1" />
-                        {workshop.time}
-                      </span>
-                    </div> */}
+                    {
+                      <div className="flex flex-wrap gap-2 text-sm text-orange-600">
+                        <span className="flex items-center">
+                          <Calendar className="h-4 w-4 mr-1" />
+                          {workshop.date}
+                        </span>
+                        <span className="flex items-center">
+                          <Clock className="h-4 w-4 mr-1" />
+                          {workshop.time}
+                        </span>
+                      </div>
+                    }
                   </CardHeader>
-                  {/* <CardContent>
-                    <div className="flex justify-between">
-                      <p className="text-orange-600 mb-4">{workshop.venue}</p>
-                      <Badge
-                        variant="outline"
-                        className="bg-red-600 text-xs text-white hover:bg-red-700"
-                      >
-                        {workshop.price}
-                      </Badge>
-                    </div>
-                  </CardContent> */}
+                  {
+                    <CardContent>
+                      <div className="flex justify-between">
+                        <p className="text-orange-600 mb-4">{workshop.venue}</p>
+                        <Badge
+                          variant="outline"
+                          className="bg-red-600 text-xs text-white hover:bg-red-700"
+                        >
+                          {workshop.price}
+                        </Badge>
+                      </div>
+                    </CardContent>
+                  }
                 </Card>
               </SmoothReveal>
             ))}
