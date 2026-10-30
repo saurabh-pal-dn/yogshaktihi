@@ -1,49 +1,46 @@
+"use client";
+
+import { useState, type FormEvent } from "react";
+import { useRouter } from "next/navigation";
 import { MessageCircle } from "lucide-react";
 import { Card, CardHeader, CardTitle, CardContent } from "./ui/card";
 import { Textarea } from "./ui/textarea";
 import { Label } from "./ui/label";
 import { Input } from "./ui/input";
 import { Button } from "./ui/button";
-import { createClient } from "@supabase/supabase-js";
+import { createReview } from "@/app/actions/reviews";
 
 const BUTTON_TIMEOUT_IN_MS = 10000;
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
-
-export const handleSubmit = async (event: {
-  preventDefault: () => void;
-  currentTarget: HTMLFormElement | undefined;
-}) => {
-  const button = document.getElementById("submit");
-  if (!button) return;
-  const originalText = button?.textContent;
-  button.textContent = "Thank you 😊";
-  button.disabled = true;
-  setTimeout(function () {
-    button.textContent = originalText;
-  }, BUTTON_TIMEOUT_IN_MS);
-  event.preventDefault();
-  const formData: FormData = new FormData(event.currentTarget);
-  const data_to_input = {
-    created_at: new Date().toISOString(),
-    name: formData.get("name"),
-    review: formData.get("review"),
-    rating: formData.get("rating"),
-    phone_number: formData.get("phone_number") || "",
-    email: formData.get("email") || "",
-  };
-  const { error } = await supabase.from("reviews").insert(data_to_input);
-  if (error) {
-    console.error("Error inserting data:", error?.message);
-    return null;
-  }
-  console.log("Data inserted successfully");
-};
-
 export function LeaveReview() {
+  const router = useRouter();
+  const [pending, setPending] = useState(false);
+  const [success, setSuccess] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    if (pending) return;
+
+    setError(null);
+    setPending(true);
+
+    const form = event.currentTarget;
+    const result = await createReview(new FormData(form));
+
+    setPending(false);
+
+    if (!result.ok) {
+      setError(result.error);
+      return;
+    }
+
+    form.reset();
+    setSuccess(true);
+    router.refresh();
+    setTimeout(() => setSuccess(false), BUTTON_TIMEOUT_IN_MS);
+  }
+
   return (
     <div className="bg-white">
       <section className="py-2 bg-white">
@@ -142,12 +139,22 @@ export function LeaveReview() {
                     placeholder="Tell us more..."
                   />
                 </div>
+                {error && (
+                  <p className="text-sm text-red-600" role="alert">
+                    {error}
+                  </p>
+                )}
                 <Button
                   type="submit"
                   id="submit"
+                  disabled={pending}
                   className="bg-red-600 hover:bg-red-700 text-white"
                 >
-                  Leave a Review
+                  {success
+                    ? "Thank you 😊"
+                    : pending
+                      ? "Sending..."
+                      : "Leave a Review"}
                 </Button>
               </form>
             </CardContent>

@@ -1,86 +1,16 @@
-"use client";
 import { Card, CardContent } from "@/components/ui/card";
 import { Star, Quote } from "lucide-react";
 import { Navigation } from "@/components/navigation";
 import { SmoothReveal } from "@/components/smooth-reveal";
 import { Footer } from "@/components/footer";
 import { LeaveReview } from "@/components/leave-review";
+import { InitialsAvatar } from "@/components/initials-avatar";
+import { getRecentReviews } from "@/lib/db";
 
-export default function TestimonialsPage() {
-  const testimonials = [
-    {
-      name: "Shristi Anand",
-      role: "Marketing Manager",
-      image: "/testimonials/profile-pictures/sa.png?height=100&width=100",
-      rating: 5,
-      text: "Priya has made me a Yoga girly now. What a serene experience!\nYoga se hi hoga. ☺️",
-      class: "Vinyasa Flow",
-    },
-    {
-      name: "Aaditya Bhawsar",
-      role: "Marketing Manager",
-      image: "/testimonials/profile-pictures/ab.png?height=100&width=100",
-      rating: 5,
-      text: "An amazing energy! Thank you for your guidance & motivation!♥️",
-      class: "Vinyasa Flow",
-    },
-    {
-      name: "Sashi Kalan",
-      role: "Software Engineer",
-      image: "/testimonials/profile-pictures/sk.png?height=100&width=100",
-      rating: 5,
-      text: "Thank you for the lovely, lively & mindful session. More love to you♥️♥️",
-      class: "Restorative Yoga",
-    },
-    {
-      name: "Utkarsh Sahu",
-      role: "IT Manager",
-      image: "/testimonials/profile-pictures/us.png?height=100&width=100",
-      rating: 5,
-      text: "It's my first time & I so relaxed now.\nGreat work team!",
-      class: "Prenatal & Family Yoga",
-    },
-    {
-      name: "Divya Singh",
-      role: "Retired Teacher",
-      image: "/testimonials/profile-pictures/ds.png?height=100&width=100",
-      rating: 5,
-      text: "Mind if full of positive energy!\nYogShaktihi has my heart!♥️♥️",
-      class: "Gentle Hatha",
-    },
-    {
-      name: "Kishika Mittal",
-      role: "College Student",
-      image: "/testimonials/profile-pictures/km.png?height=100&width=100",
-      rating: 5,
-      text: "Amazing vibes, loved the energy.\nHappy Yoga Day!",
-      class: "Meditation Circle",
-    },
-    {
-      name: "Fuzail Azaad",
-      role: "Business Owner",
-      image: "/testimonials/profile-pictures/fa.png?height=100&width=100",
-      rating: 5,
-      text: "Such a beautiful experience!\nPretty morning,\nBeautiful experience!\nCouldn't have asked for more.♥️",
-      class: "Power Yoga",
-    },
-    {
-      name: "Beatriz Freitas",
-      role: "Nurse",
-      image: "/testimonials/profile-pictures/bf.png?height=100&width=100",
-      rating: 5,
-      text: "Such a wholesome experience ♥️\nLOVED IT!\nWill be practicing Yoga everyday Now! ♥️",
-      class: "Yin Yoga",
-    },
-    {
-      name: "Mehak Singh",
-      role: "Artist",
-      image: "/testimonials/profile-pictures/ms.png?height=100&width=100",
-      rating: 5,
-      text: "Hi, it was so amazing & relaxing at the same time. Thank you so much! 😊",
-      class: "Morning Flow",
-    },
-  ];
+export const revalidate = 3600;
+
+export default async function TestimonialsPage() {
+  const reviews = await getRecentReviews(9);
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-orange-50 to-red-50">
@@ -114,18 +44,6 @@ export default function TestimonialsPage() {
               )
             )}
           </div>
-          <style jsx>{`
-            @keyframes fadeIn {
-              from {
-                opacity: 0;
-                transform: scale(0.95) translateY(20px);
-              }
-              to {
-                opacity: 1;
-                transform: scale(1) translateY(0);
-              }
-            }
-          `}</style>
         </div>
 
         {/* Stats Section */}
@@ -155,31 +73,24 @@ export default function TestimonialsPage() {
         {/* Testimonials Grid */}
         <section className="mb-16">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {testimonials.map((testimonial, index) => (
-              <SmoothReveal delay={100}>
-                <Card
-                  key={index}
-                  className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow"
-                >
+            {reviews.map((review) => (
+              <SmoothReveal key={review.id} delay={100}>
+                <Card className="border-orange-100 bg-white/80 hover:shadow-lg transition-shadow">
                   <CardContent className="p-6">
                     <div className="flex items-center mb-4">
-                      <img
-                        src={testimonial.image || "/placeholder.svg"}
-                        alt={testimonial.name}
-                        className="w-12 h-12 rounded-full mr-2 object-cover"
+                      <InitialsAvatar
+                        name={review.name}
+                        className="mr-2 h-12 w-12 text-sm"
                       />
                       <div>
                         <h3 className="font-medium text-lg text-red-800">
-                          {testimonial.name}
+                          {review.name}
                         </h3>
-                        {/* <p className="text-sm text-orange-600">
-                          {testimonial.role}
-                        </p> */}
                       </div>
                     </div>
 
                     <div className="flex mb-3">
-                      {[...Array(testimonial.rating)].map((_, i) => (
+                      {[...Array(review.rating)].map((_, i) => (
                         <Star
                           key={i}
                           className="h-4 w-4 fill-yellow-400 text-yellow-400"
@@ -190,13 +101,9 @@ export default function TestimonialsPage() {
                     <div className="relative mb-4">
                       <Quote className="h-6 w-6 text-orange-300 absolute -top-2 -left-1" />
                       <p className="text-orange-600 pl-6 italic">
-                        "{testimonial.text}"
+                        "{review.text}"
                       </p>
                     </div>
-                    {/* UNUSED: Favourite class info */}
-                    {/* <div className="text-xs text-orange-500 font-medium">
-                      Favorite Class: {testimonial.class}
-                    </div> */}
                   </CardContent>
                 </Card>
               </SmoothReveal>
